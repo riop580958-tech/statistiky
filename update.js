@@ -1,0 +1,178 @@
+// Stáhne tabulky s vyloučeními z webů lig v pravém prohlížeči a pošle je na tvůj web (tabulka.php).
+// Spouští ho GitHub Actions podle časovače, takže nepotřebuješ zapnutý počítač.
+const { chromium } = require('playwright');
+
+const ENDPOINT = (process.env.ENDPOINT || '').trim();     // např. https://statistiky.gamer.free/tabulka.php
+const TOKEN    = (process.env.PUSH_TOKEN || '').trim();   // stejný jako PUSH_TOKEN v tabulka.php
+
+/* ===== SEM VLOŽ ADRESY STRÁNEK S TABULKOU VYLOUČENÍ =====
+   key   = záložka v tabulce průměrů (neměň)
+   url   = adresa stránky, kde je vidět tabulka s vyloučeními (zkopíruj z adresního řádku)
+   click = (nepovinné) text záložky, na kterou je potřeba kliknout, aby se tabulka zobrazila */
+const LEAGUES = [
+  { key: 'finsko',    url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
+  { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
+  { key: 'cesko',     url: 'ZDE_VLOZ_ADRESU' },
+  { key: 'slovensko', url: 'ZDE_VLOZ_ADRESU' },
+  { key: 'svedsko',   url: 'ZDE_VLOZ_ADRESU' },
+  { key: 'svycarsko', url: 'ZDE_VLOZ_ADRESU' },
+  { key: 'rakousko',  url: 'ZDE_VLOZ_ADRESU', click: 'Fair Play' },
+];
+/* ======================================================== */
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+
+// Tahle funkce běží uvnitř stránky: najde tabulku se zápasy a 2min vyloučeními (stejná logika jako v Tampermonkey skriptu).
+function extractInPage() {
+  var GAMES = /^(z|gp|sp|o|ott|pel|pelit|ottelut|zap|z\u00e1pasy|zapasy|spiele|games|matches|games played)\.?$/;
+  var PEN = /^(p2|minor|min2|2 ?-?min\.?|2['\u2019\u2032\u00b4`]?|(.* )?2 ?min.*|.*j\u00e4\u00e4h.*2.*|.*2-?minuten.*|.*zweiminuten.*|.*minor.*|.*kleine strafe.*)$/;
+  function norm(t) { return (t || '').replace(/[\u25B2\u25BC\u25B4\u25BE\u2191\u2193\u2195]/g, '').replace(/[\s\u00a0]+/g, ' ').trim().toLowerCase(); }
+  function isGames(t) { return GAMES.test(t) || t === 'g'; }
+  function isPen(t) { return PEN.test(t) && !/pim|avg|%|\/gp|per game|pro spiel/.test(t); }
+  function ownText(el) { var t = '', n = el.firstChild; while (n) { if (n.nodeType === 3) t += n.nodeValue; n = n.nextSibling; } return t; }
+  function numOf(t) { var m = (t || '').replace(/\u00a0/g, ' ').trim(); return /^-?\d+([.,]\d+)?$/.test(m) ? parseFloat(m.replace(',', '.')) : NaN; }
+  function cellText(c) { return (c.textContent || '').replace(/[\s\u00a0]+/g, ' ').trim(); }
+
+  function geometry() {
+    var all = document.body ? document.body.getElementsByTagName('*') : [], gs = [], ps = [], nums = [], texts = [], i;
+    for (i = 0; i < all.length; i++) {
+      var el = all[i], tag = el.tagName;
+      if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT') continue;
+      var txt = ownText(el), n = norm(txt);
+      if (!n || n.length > 40) continue;
+      var r = el.getBoundingClientRect();
+      if (!r.width || !r.height) continue;
+      var c = { cx: r.left + r.width / 2, cy: r.top + r.height / 2, txt: txt.trim() };
+      if (n.length <= 30) { if (isGames(n)) { c.weak = (n === 'g'); gs.push(c); } else if (isPen(n)) ps.push(c); }
+      c.v = numOf(txt);
+      if (!isNaN(c.v)) nums.push(c); else if (/[A-Za-z\u00c0-\u024f]{2}/.test(txt)) texts.push(c);
+    }
+    var TOL = 30, groups = [];
+    ps.forEach(function (P) {
+      var G = null, bs = 1e9;
+      gs.forEach(function (g) {
+        var dx = Math.abs(g.cx - P.cx), score = dx + (g.weak ? 100000 : 0);
+        if (Math.abs(g.cy - P.cy) < 12 && dx > 3 && score < bs) { bs = score; G = g; }
+      });
+      if (!G) return;
+      var col = nums.filter(function (q) { return q.cy > P.cy + 6 && Math.abs(q.cx - P.cx) < TOL; }).sort(function (a, b) { return a.cy - b.cy; });
+      var last = P.cy, rows = [];
+      for (var k = 0; k < col.length; k++) {
+        var p = col[k];
+        if (p.cy - last > 80) break;
+        last = p.cy;
+        var g = null, gb = 1e9;
+        nums.forEach(function (q) { var dx = Math.abs(q.cx - G.cx); if (Math.abs(q.cy - p.cy) < 8 && dx < TOL && dx < gb) { gb = dx; g = q; } });
+        if (g && g.v > 0 && Math.round(p.v) === p.v) {
+          var team = null, tx = 1e9, limit = Math.min(G.cx, P.cx) - 5;
+          texts.forEach(function (t) { if (Math.abs(t.cy - p.cy) < 14 && t.cx < limit && t.cx < tx) { tx = t.cx; team = t.txt; } });
+          if (team) rows.push({ team: team, gp: g.v, pen: p.v });
+        }
+      }
+      if (rows.length) groups.push({ cy: P.cy, rows: rows });
+    });
+    return groups;
+  }
+
+  function fromTables() {
+    var groups = [], tables = document.getElementsByTagName('table');
+    for (var t = 0; t < tables.length; t++) {
+      var tb = tables[t], trs = tb.rows;
+      if (!trs || trs.length < 5) continue;
+      for (var h = 0; h < Math.min(3, trs.length); h++) {
+        var hc = trs[h].cells, gi = -1, pi = -1, ti = -1, weak = -1, i;
+        for (i = 0; i < hc.length; i++) {
+          var n = norm(cellText(hc[i]));
+          if (!n || n.length > 30) continue;
+          if (gi < 0 && isGames(n)) { if (n === 'g') { if (weak < 0) weak = i; } else gi = i; continue; }
+          if (pi < 0 && isPen(n)) { pi = i; continue; }
+          if (ti < 0 && /^(team|t\u00fdm|tym|t\u00edm|klub|club|lag|joukkue|mannschaft|verein|dru\u017estvo)$/.test(n)) ti = i;
+        }
+        if (gi < 0) gi = weak;
+        if (gi < 0 || pi < 0) continue;
+        var rows = [];
+        for (var r = h + 1; r < trs.length; r++) {
+          var c = trs[r].cells;
+          if (c.length <= Math.max(gi, pi)) continue;
+          var g = numOf(cellText(c[gi])), p = numOf(cellText(c[pi]));
+          if (isNaN(g) || isNaN(p) || g <= 0 || Math.round(p) !== p) continue;
+          var team = (ti >= 0 && ti < c.length) ? cellText(c[ti]) : null;
+          if (!team) for (var k = 0; k < c.length; k++) if (k !== gi && k !== pi && /[A-Za-z\u00c0-\u024f]{2}/.test(cellText(c[k]))) { team = cellText(c[k]); break; }
+          if (team) rows.push({ team: team, gp: g, pen: p });
+        }
+        if (rows.length >= 4) { groups.push({ cy: tb.getBoundingClientRect().top, rows: rows }); break; }
+      }
+    }
+    return groups;
+  }
+
+  function pickBest(gr) {
+    var b = [];
+    gr.sort(function (a, c) { return a.cy - c.cy; });
+    for (var q = 0; q < gr.length; q++) if (gr[q].rows.length >= 8) { b = gr[q].rows; break; }
+    if (!b.length) gr.forEach(function (g) { if (g.rows.length > b.length) b = g.rows; });
+    return b;
+  }
+  var best = pickBest(geometry());
+  if (best.length < 8) { var vt = pickBest(fromTables()); if (vt.length > best.length) best = vt; }
+  return best;
+}
+
+async function bestRows(page) {
+  let best = [];
+  for (const frame of page.frames()) {
+    try {
+      const rows = await frame.evaluate(extractInPage);
+      if (rows.length >= 8) return rows;
+      if (rows.length > best.length) best = rows;
+    } catch (e) { /* rámec může být nedostupný */ }
+  }
+  return best;
+}
+
+async function push(key, rows) {
+  const res = await fetch(`${ENDPOINT}?push=1&i=1`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'User-Agent': UA },
+    body: JSON.stringify({ token: TOKEN, league: key, rows }),
+  });
+  const text = await res.text();
+  let j = null;
+  try { j = JSON.parse(text); } catch (e) {}
+  if (j && j.ok) { console.log(`  OK   ${key}: uloženo ${j.count} týmů`); return true; }
+  console.log(`  CHYBA ${key}: server odpověděl (${res.status}): ${text.slice(0, 200).replace(/\s+/g, ' ')}`);
+  return false;
+}
+
+(async () => {
+  if (!ENDPOINT || !TOKEN) { console.log('Chybí tajné proměnné ENDPOINT nebo PUSH_TOKEN (Settings -> Secrets).'); process.exit(1); }
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 1600, height: 1400 }, userAgent: UA, locale: 'en-US' });
+  let okCount = 0;
+
+  for (const lg of LEAGUES) {
+    if (!lg.url || lg.url.startsWith('ZDE_')) { console.log(`- ${lg.key}: přeskočeno (není vyplněná adresa)`); continue; }
+    console.log(`- ${lg.key}: ${lg.url}`);
+    const page = await ctx.newPage();
+    let rows = [];
+    try {
+      const resp = await page.goto(lg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      if (resp && resp.status() >= 400) console.log(`  stránka vrátila HTTP ${resp.status()}`);
+      for (let attempt = 0; attempt < 4 && rows.length < 8; attempt++) {
+        await page.waitForTimeout(attempt === 0 ? 6000 : 5000);
+        if (lg.click && attempt === 1) {
+          try { await page.getByText(new RegExp('^\\s*' + lg.click + '\\s*$', 'i')).first().click({ timeout: 5000 }); } catch (e) { console.log('  záložku se nepodařilo kliknout'); }
+        }
+        rows = await bestRows(page);
+      }
+    } catch (e) {
+      console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
+    }
+    await page.close();
+    if (rows.length >= 8) { if (await push(lg.key, rows)) okCount++; }
+    else console.log(`  tabulku jsem nenašel (řádků: ${rows.length})`);
+  }
+
+  await browser.close();
+  console.log(`Hotovo, aktualizováno lig: ${okCount}`);
+})();
