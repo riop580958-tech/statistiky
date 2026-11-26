@@ -12,11 +12,11 @@ const TOKEN    = (process.env.PUSH_TOKEN || '').trim();   // stejný jako PUSH_T
 const LEAGUES = [
   { key: 'finsko',    url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
   { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
-  { key: 'cesko',     url: 'ZDE_VLOZ_ADRESU' },
-  { key: 'slovensko', url: 'ZDE_VLOZ_ADRESU' },
-  { key: 'svedsko',   url: 'ZDE_VLOZ_ADRESU' },
-  { key: 'svycarsko', url: 'ZDE_VLOZ_ADRESU' },
-  { key: 'rakousko',  url: 'ZDE_VLOZ_ADRESU', click: 'Fair Play' },
+  { key: 'cesko',     url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
+  { key: 'slovensko', url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
+  { key: 'svedsko',   url: 'https://statistiky.gamer.free/index.php?l=69dcd89c' },
+  { key: 'svycarsko', url: 'https://statistiky.gamer.free/index.php?l=2ac6d473' },
+  { key: 'rakousko',  url: 'https://statistiky.gamer.free/index.php?l=7e9a312f', click: 'Fair Play' },
 ];
 /* ======================================================== */
 
