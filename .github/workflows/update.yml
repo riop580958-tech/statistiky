@@ -2,7 +2,7 @@ name: Aktualizace statistik
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # každých 30 minut
+    - cron: "7,37 * * * *"   # každých 30 minut
   workflow_dispatch:          # tlačítko "Run workflow" pro ruční spuštění
 
 jobs:
