@@ -130,17 +130,23 @@ async function bestRows(page) {
   return best;
 }
 
-async function push(key, rows) {
-  const res = await fetch(`${ENDPOINT}?push=1&i=1`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'User-Agent': UA },
-    body: JSON.stringify({ token: TOKEN, league: key, rows }),
-  });
-  const text = await res.text();
+// Odeslání dat probíhá uvnitř stránky tvého webu (v prohlížeči), takže projde ochranou aes.js.
+async function push(page, key, rows) {
+  const r = await page.evaluate(async ({ url, payload }) => {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'same-origin',
+        body: JSON.stringify(payload),
+      });
+      return { status: res.status, text: await res.text() };
+    } catch (e) { return { status: 0, text: String(e) }; }
+  }, { url: `${ENDPOINT}?push=1&i=1`, payload: { token: TOKEN, league: key, rows } });
   let j = null;
-  try { j = JSON.parse(text); } catch (e) {}
+  try { j = JSON.parse(r.text); } catch (e) {}
   if (j && j.ok) { console.log(`  OK   ${key}: uloženo ${j.count} týmů`); return true; }
-  console.log(`  CHYBA ${key}: server odpověděl (${res.status}): ${text.slice(0, 200).replace(/\s+/g, ' ')}`);
+  console.log(`  CHYBA ${key}: server odpověděl (${r.status}): ${r.text.slice(0, 200).replace(/\s+/g, ' ')}`);
   return false;
 }
 
@@ -149,6 +155,16 @@ async function push(key, rows) {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 1400 }, userAgent: UA, locale: 'en-US' });
   let okCount = 0;
+
+  // Stránka tvého webu: otevře se jako běžný prohlížeč, projde kontrolou aes.js a z ní se pak posílají data.
+  const pushPage = await ctx.newPage();
+  for (let i = 0; i < 4; i++) {
+    try { await pushPage.goto(ENDPOINT + '?i=1', { waitUntil: 'domcontentloaded', timeout: 60000 }); } catch (e) {}
+    await pushPage.waitForTimeout(4000);
+    const html = await pushPage.content();
+    if (!html.includes('aes.js')) { console.log('Kontrola serveru prošla.'); break; }
+    console.log('Kontrola serveru ještě neprošla, zkouším znovu...');
+  }
 
   for (const lg of LEAGUES) {
     if (!lg.url || lg.url.startsWith('ZDE_')) { console.log(`- ${lg.key}: přeskočeno (není vyplněná adresa)`); continue; }
@@ -169,7 +185,7 @@ async function push(key, rows) {
       console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
     }
     await page.close();
-    if (rows.length >= 8) { if (await push(lg.key, rows)) okCount++; }
+    if (rows.length >= 8) { if (await push(pushPage, lg.key, rows)) okCount++; }
     else console.log(`  tabulku jsem nenašel (řádků: ${rows.length})`);
   }
 
