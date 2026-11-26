@@ -14,9 +14,9 @@ const LEAGUES = [
   { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
   { key: 'cesko',     url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
   { key: 'slovensko', url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
-  { key: 'svedsko',   url: 'https://statistiky.gamer.free/index.php?l=69dcd89c' },
-  { key: 'svycarsko', url: 'https://statistiky.gamer.free/index.php?l=2ac6d473' },
-  { key: 'rakousko',  url: 'https://statistiky.gamer.free/index.php?l=7e9a312f', click: 'Fair Play' },
+  { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
+  { key: 'svycarsko', url: 'https://www.nationalleague.ch/team-stat/pim' },
+  { key: 'rakousko',  url: 'https://www.eishockey.at/en/game-center/ice/teams', click: 'Fair Play' },
 ];
 /* ======================================================== */
 
