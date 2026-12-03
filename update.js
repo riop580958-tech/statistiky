@@ -11,8 +11,7 @@ const TOKEN    = (process.env.PUSH_TOKEN || '').trim();   // stejný jako PUSH_T
    click = (nepovinné) text záložky, na kterou je potřeba kliknout, aby se tabulka zobrazila */
 const LEAGUES = [
   { key: 'finsko',    url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
-  // exclude = týmy, které v dané soutěži NEJSOU. Tabulka, kde se objeví, se odmítne jako špatná.
-  { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty', exclude: ['Meziříčí', 'Mezirici'] },
+  { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
   { key: 'cesko',     url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
   { key: 'slovensko', url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
   { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
@@ -33,7 +32,6 @@ function extractInPage() {
   function ownText(el) { var t = '', n = el.firstChild; while (n) { if (n.nodeType === 3) t += n.nodeValue; n = n.nextSibling; } return t; }
   function numOf(t) { var m = (t || '').replace(/\u00a0/g, ' ').trim(); return /^-?\d+([.,]\d+)?$/.test(m) ? parseFloat(m.replace(',', '.')) : NaN; }
   function cellText(c) { return (c.textContent || '').replace(/[\s\u00a0]+/g, ' ').trim(); }
-  function commonAncestor(a, b) { var n = a; while (n && !n.contains(b)) n = n.parentElement; return n || document.body; }
 
   function geometry() {
     var all = document.body ? document.body.getElementsByTagName('*') : [], gs = [], ps = [], nums = [], texts = [], i;
@@ -44,7 +42,7 @@ function extractInPage() {
       if (!n || n.length > 40) continue;
       var r = el.getBoundingClientRect();
       if (!r.width || !r.height) continue;
-      var c = { el: el, cx: r.left + r.width / 2, cy: r.top + r.height / 2, txt: txt.trim() };
+      var c = { cx: r.left + r.width / 2, cy: r.top + r.height / 2, txt: txt.trim() };
       if (n.length <= 30) { if (isGames(n)) { c.weak = (n === 'g'); gs.push(c); } else if (isPen(n)) ps.push(c); }
       c.v = numOf(txt);
       if (!isNaN(c.v)) nums.push(c); else if (/[A-Za-z\u00c0-\u024f]{2}/.test(txt)) texts.push(c);
@@ -66,8 +64,8 @@ function extractInPage() {
         var g = null, gb = 1e9;
         nums.forEach(function (q) { var dx = Math.abs(q.cx - G.cx); if (Math.abs(q.cy - p.cy) < 8 && dx < TOL && dx < gb) { gb = dx; g = q; } });
         if (g && g.v > 0 && Math.round(p.v) === p.v) {
-          var team = null, tx = 1e9, limit = Math.min(G.cx, P.cx) - 5, box = commonAncestor(G.el, p.el);
-          texts.forEach(function (t) { if (Math.abs(t.cy - p.cy) < 14 && t.cx < limit && t.cx < tx && box.contains(t.el)) { tx = t.cx; team = t.txt; } });
+          var team = null, tx = 1e9, limit = Math.min(G.cx, P.cx) - 5;
+          texts.forEach(function (t) { if (Math.abs(t.cy - p.cy) < 14 && t.cx < limit && t.cx < tx) { tx = t.cx; team = t.txt; } });
           if (team) rows.push({ team: team, gp: g.v, pen: p.v });
         }
       }
@@ -115,29 +113,50 @@ function extractInPage() {
     if (!b.length) gr.forEach(function (g) { if (g.rows.length > b.length) b = g.rows; });
     return b;
   }
-  // vrátí všechny nalezené tabulky odshora dolů, vybírá se až v Node podle pravidel
-  var groups = geometry().concat(fromTables());
-  groups.sort(function (a, b) { return a.cy - b.cy; });
-  return groups.map(function (g) { return g.rows; });
+  var best = pickBest(geometry());
+  if (best.length < 8) { var vt = pickBest(fromTables()); if (vt.length > best.length) best = vt; }
+  return best;
 }
 
-function allowed(rows, lg) {
-  if (!lg.exclude) return true;
-  return !rows.some(r => lg.exclude.some(x => String(r.team).toLowerCase().includes(x.toLowerCase())));
-}
-
-async function bestRows(page, lg) {
-  let fallback = [];
+async function bestRows(page) {
+  let best = [];
   for (const frame of page.frames()) {
-    let groups = [];
-    try { groups = await frame.evaluate(extractInPage); } catch (e) { continue; }   // rámec může být nedostupný
-    for (const rows of groups) {
-      if (!allowed(rows, lg)) { console.log(`  přeskočena tabulka se špatnými týmy (${rows.length} řádků)`); continue; }
+    try {
+      const rows = await frame.evaluate(extractInPage);
       if (rows.length >= 8) return rows;
-      if (rows.length > fallback.length) fallback = rows;
-    }
+      if (rows.length > best.length) best = rows;
+    } catch (e) { /* rámec může být nedostupný */ }
   }
-  return fallback;
+  return best;
+}
+
+// Když stránka nejde přečíst, vypíše do logu, co na ní skript vidí (pomůže najít, co se změnilo).
+async function diagnose(page) {
+  try {
+    const info = await page.evaluate(() => {
+      const own = (el) => { let t = ''; for (let n = el.firstChild; n; n = n.nextSibling) if (n.nodeType === 3) t += n.nodeValue; return t.replace(/\s+/g, ' ').trim(); };
+      const set = new Set();
+      document.querySelectorAll('body *').forEach((el) => { const t = own(el); if (t && t.length <= 14 && !/^[\d.,:%-]+$/.test(t)) set.add(t); });
+      return {
+        title: document.title, url: location.href, tables: document.getElementsByTagName('table').length,
+        texts: Array.from(set).slice(0, 80), body: (document.body ? document.body.innerText : '').replace(/\s+/g, ' ').slice(0, 300),
+      };
+    });
+    console.log(`  DIAGNOSTIKA: titulek="${info.title}" | adresa=${info.url} | tabulek: ${info.tables} | rámců: ${page.frames().length}`);
+    console.log(`  DIAGNOSTIKA krátké texty: ${info.texts.join(' | ')}`);
+    console.log(`  DIAGNOSTIKA začátek stránky: ${info.body}`);
+  } catch (e) { console.log('  diagnostika selhala:', String(e.message || e).split('\n')[0]); }
+}
+
+// Zavře běžnou cookie lištu, která může zakrývat tabulku.
+async function acceptCookies(page) {
+  const re = /^(accept all|accept|allow all|agree|i agree|alle akzeptieren|akzeptieren|alle zulassen|zustimmen|einverstanden|souhlasím|přijmout vše|hyväksy kaikki)$/i;
+  for (const frame of page.frames()) {
+    try {
+      const btn = frame.getByRole('button', { name: re }).first();
+      if (await btn.count()) { await btn.click({ timeout: 2000 }); console.log('  potvrdil jsem cookie lištu'); return; }
+    } catch (e) { /* tlačítko tu není */ }
+  }
 }
 
 // Odeslání dat probíhá uvnitř stránky tvého webu (v prohlížeči), takže projde ochranou aes.js.
@@ -152,7 +171,7 @@ async function push(page, key, rows) {
       });
       return { status: res.status, text: await res.text() };
     } catch (e) { return { status: 0, text: String(e) }; }
-  }, { url: `${ENDPOINT}?push=1&i=1`, payload: { token: TOKEN, league: key, rows, src: 'github' } });
+  }, { url: `${ENDPOINT}?push=1&i=1`, payload: { token: TOKEN, league: key, rows } });
   let j = null;
   try { j = JSON.parse(r.text); } catch (e) {}
   if (j && j.ok) { console.log(`  OK   ${key}: uloženo ${j.count} týmů`); return true; }
@@ -186,11 +205,13 @@ async function push(page, key, rows) {
       if (resp && resp.status() >= 400) console.log(`  stránka vrátila HTTP ${resp.status()}`);
       for (let attempt = 0; attempt < 4 && rows.length < 8; attempt++) {
         await page.waitForTimeout(attempt === 0 ? 6000 : 5000);
+        if (attempt <= 1) await acceptCookies(page);
         if (lg.click && attempt === 1) {
           try { await page.getByText(new RegExp('^\\s*' + lg.click + '\\s*$', 'i')).first().click({ timeout: 5000 }); } catch (e) { console.log('  záložku se nepodařilo kliknout'); }
         }
-        rows = await bestRows(page, lg);
+        rows = await bestRows(page);
       }
+      if (rows.length < 8) await diagnose(page);
     } catch (e) {
       console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
     }
