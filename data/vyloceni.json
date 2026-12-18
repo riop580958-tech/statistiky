@@ -1,15 +1,15 @@
 {
   "ligy": {
     "finsko": {
-      "aktualizovano": "2026-12-18T00:49:23.723Z",
+      "aktualizovano": "2026-12-18T06:30:14.795Z",
       "tymy": [
         {
-          "team": "Ilves",
+          "team": "K-Espoo",
           "gp": 34,
           "pen": 113
         },
         {
-          "team": "Kärpät",
+          "team": "SaiPa",
           "gp": 29,
           "pen": 108
         },
@@ -24,17 +24,17 @@
           "pen": 105
         },
         {
-          "team": "STANDINGS 2026-27",
+          "team": "KalPa",
           "gp": 32,
           "pen": 105
         },
         {
-          "team": "Live score",
+          "team": "Ässät",
           "gp": 33,
           "pen": 104
         },
         {
-          "team": "Team",
+          "team": "KooKoo",
           "gp": 33,
           "pen": 102
         },
@@ -44,17 +44,17 @@
           "pen": 100
         },
         {
-          "team": "JYP",
+          "team": "Kärpät",
           "gp": 33,
           "pen": 98
         },
         {
-          "team": "Jukurit",
+          "team": "Sport",
           "gp": 31,
           "pen": 96
         },
         {
-          "team": "SaiPa",
+          "team": "Ilves",
           "gp": 34,
           "pen": 92
         },
@@ -69,17 +69,17 @@
           "pen": 86
         },
         {
-          "team": "Kärpät",
+          "team": "HPK",
           "gp": 32,
           "pen": 85
         },
         {
-          "team": "HPK",
+          "team": "Pelicans",
           "gp": 31,
           "pen": 84
         },
         {
-          "team": "HIFK",
+          "team": "Lukko",
           "gp": 32,
           "pen": 78
         },
