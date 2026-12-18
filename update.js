@@ -30,6 +30,13 @@ function saveLeague(store, key, rows) {
   return changed;
 }
 
+// Kontrola, že tabulka dává smysl (jedinečné názvy týmů, žádné texty z menu). Špatná data se neukládají.
+function rowsLookValid(rows) {
+  const bad = /standings|live score|^team$|^joukkue$|^club$|^tým$/i;
+  const names = rows.map((r) => r.team.trim().toLowerCase());
+  return new Set(names).size === names.length && !rows.some((r) => bad.test(r.team.trim()));
+}
+
 function writeStore(store) {
   fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
   const sorted = { ligy: {} };
@@ -42,9 +49,9 @@ function writeStore(store) {
    url   = adresa stránky, kde je vidět tabulka s vyloučeními (zkopíruj z adresního řádku)
    click = (nepovinné) text záložky, na kterou je potřeba kliknout, aby se tabulka zobrazila */
 const LEAGUES = [
-  { key: 'finsko',    url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
+  { key: 'finsko',    nameNearest: true, url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
   { key: 'maxaliga',  http: { gp: ['gp'], pen: ['2min'] }, url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
-  { key: 'cesko',     http: { gp: ['gp'], pen: ['2min'] }, url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
+  { key: 'cesko',     http: { gp: ['gp'], pen: ['2min'] }, url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty' },
   { key: 'slovensko', http: { gp: ['z', 'gp'], pen: ['p2'] }, url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
   { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
   { key: 'svycarsko', url: 'https://www.nationalleague.ch/team-stat/pim' },
@@ -55,7 +62,8 @@ const LEAGUES = [
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
 // Tahle funkce běží uvnitř stránky: najde tabulku se zápasy a 2min vyloučeními (stejná logika jako v Tampermonkey skriptu).
-function extractInPage() {
+function extractInPage(opts) {
+  var NEAREST = !!(opts && opts.nearest);
   var GAMES = /^(z|gp|sp|o|ott|pel|pelit|ottelut|zap|z\u00e1pasy|zapasy|spiele|games|matches|games played)\.?$/;
   var PEN = /^(p2|minor|min2|2 ?-?min\.?|2['\u2019\u2032\u00b4`]?|(.* )?2 ?min.*|.*j\u00e4\u00e4h.*2.*|.*2-?minuten.*|.*zweiminuten.*|.*minor.*|.*kleine strafe.*)$/;
   function norm(t) { return (t || '').replace(/[\u25B2\u25BC\u25B4\u25BE\u2191\u2193\u2195]/g, '').replace(/[\s\u00a0]+/g, ' ').trim().toLowerCase(); }
@@ -96,8 +104,11 @@ function extractInPage() {
         var g = null, gb = 1e9;
         nums.forEach(function (q) { var dx = Math.abs(q.cx - G.cx); if (Math.abs(q.cy - p.cy) < 8 && dx < TOL && dx < gb) { gb = dx; g = q; } });
         if (g && g.v > 0 && Math.round(p.v) === p.v) {
-          var team = null, tx = 1e9, limit = Math.min(G.cx, P.cx) - 5;
-          texts.forEach(function (t) { if (Math.abs(t.cy - p.cy) < 14 && t.cx < limit && t.cx < tx) { tx = t.cx; team = t.txt; } });
+          var team = null, tx = NEAREST ? -1e9 : 1e9, limit = Math.min(G.cx, P.cx) - 5;
+          texts.forEach(function (t) {
+            if (Math.abs(t.cy - p.cy) >= 14 || t.cx >= limit) return;
+            if (NEAREST ? t.cx > tx : t.cx < tx) { tx = t.cx; team = t.txt; }
+          });
           if (team) rows.push({ team: team, gp: g.v, pen: p.v });
         }
       }
@@ -199,11 +210,11 @@ async function rowsViaHttp(lg) {
   }
 }
 
-async function bestRows(page) {
+async function bestRows(page, opts) {
   let best = [];
   for (const frame of page.frames()) {
     try {
-      const rows = await frame.evaluate(extractInPage);
+      const rows = await frame.evaluate(extractInPage, opts || {});
       if (rows.length >= 8) return rows;
       if (rows.length > best.length) best = rows;
     } catch (e) { /* rámec může být nedostupný */ }
@@ -264,8 +275,9 @@ async function push(page, key, rows) {
   const pushEnabled = !!(ENDPOINT && TOKEN);
   if (!pushEnabled) console.log('Chybí ENDPOINT nebo PUSH_TOKEN: data se uloží jen do data/vyloceni.json, na web se posílat nebudou.');
   const store = loadStore();
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ['--disable-blink-features=AutomationControlled'] });
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 1400 }, userAgent: UA, locale: 'en-US' });
+  await ctx.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => undefined }); });
   let okCount = 0;
 
   // Stránka tvého webu: otevře se jako běžný prohlížeč, projde kontrolou aes.js a z ní se pak posílají data.
@@ -290,19 +302,29 @@ async function push(page, key, rows) {
       try {
         const resp = await page.goto(lg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
         if (resp && resp.status() >= 400) console.log(`  stránka vrátila HTTP ${resp.status()}`);
+        // Cloudflare kontrola ("Just a moment..."): počkáme až 40 s, jestli se sama vyřeší
+        for (let w = 0; w < 20 && /just a moment|attention required/i.test(await page.title().catch(() => '')); w++) {
+          if (w === 0) console.log('  Cloudflare kontrola, čekám...');
+          await page.waitForTimeout(2000);
+        }
         for (let attempt = 0; attempt < 4 && rows.length < 8; attempt++) {
           await page.waitForTimeout(attempt === 0 ? 6000 : 5000);
           if (attempt <= 1) await acceptCookies(page);
           if (lg.click && attempt === 1) {
             try { await page.getByText(new RegExp('^\\s*' + lg.click + '\\s*$', 'i')).first().click({ timeout: 5000 }); } catch (e) { console.log('  záložku se nepodařilo kliknout'); }
           }
-          rows = await bestRows(page);
+          rows = await bestRows(page, { nearest: !!lg.nameNearest });
         }
         if (rows.length < 8) await diagnose(page);
       } catch (e) {
         console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
       }
       await page.close();
+    }
+    if (rows.length >= 8 && !rowsLookValid(rows)) {
+      console.log('  data vypadají špatně (duplicitní nebo nesmyslné názvy týmů), neukládám a mažu starý záznam ligy:', rows.slice(0, 4).map((r) => r.team).join(' | '));
+      delete store.ligy[lg.key];
+      rows = [];
     }
     if (rows.length >= 8) {
       const changed = saveLeague(store, lg.key, rows);
