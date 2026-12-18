@@ -56,6 +56,8 @@ const LEAGUES = [
   { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
   { key: 'svycarsko', url: 'https://www.nationalleague.ch/team-stat/pim' },
   { key: 'rakousko',  url: 'https://www.eishockey.at/en/game-center/ice/teams', click: 'Fair Play' },
+  // NHL: nejdřív oficiální API (rowsFn), když selže, zkusí se tabulka na webu nhl.com v prohlížeči (sloupec Minors)
+  { key: 'nhl',       rowsFn: nhlRows, url: 'https://www.nhl.com/stats/teams?report=penalties&reportType=season&seasonFrom=20262027&seasonTo=20262027&gameType=2&sort=minors&page=0&pageSize=50' },
 ];
 /* ======================================================== */
 
@@ -251,6 +253,154 @@ async function acceptCookies(page) {
   }
 }
 
+// ===== Společné pomocné funkce =====
+// Dnešní datum (a posun ve dnech) v pražském čase ve tvaru RRRR-MM-DD
+function pragueDate(offsetDays) {
+  const d = new Date(Date.now() + (offsetDays || 0) * 86400000);
+  return d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Prague' });
+}
+
+// ===== NHL: počet 2min trestů (minors) z oficiálního API, které používá i nhl.com/stats =====
+async function nhlRows() {
+  try {
+    const [y, m] = pragueDate(0).split('-').map(Number);
+    const startYear = m >= 9 ? y : y - 1;                       // sezóna začíná v říjnu: od září = nová sezóna
+    const season = `${startYear}${startYear + 1}`;               // např. 20262027
+    const q = 'isAggregate=false&isGame=false&start=0&limit=50'
+      + '&sort=' + encodeURIComponent('[{"property":"minors","direction":"DESC"}]')
+      + '&factCayenneExp=' + encodeURIComponent('gamesPlayed>=1')
+      + '&cayenneExp=' + encodeURIComponent(`gameTypeId=2 and seasonId<=${season} and seasonId>=${season}`);
+    const res = await fetch('https://api.nhle.com/stats/rest/en/team/penalties?' + q, {
+      headers: { 'User-Agent': UA, 'Accept': 'application/json' },
+      signal: AbortSignal.timeout(30000),
+    });
+    if (!res.ok) { console.log(`  NHL API: HTTP ${res.status}, zkouším prohlížeč`); return []; }
+    const j = await res.json();
+    const arr = Array.isArray(j.data) ? j.data : [];
+    if (!arr.length) { console.log('  NHL API: prázdná odpověď, zkouším prohlížeč'); return []; }
+    const rows = arr
+      .map((r) => ({ team: r.teamFullName || r.teamName, gp: Number(r.gamesPlayed), pen: Number(r.minors != null ? r.minors : r.minorPenalties) }))
+      .filter((r) => r.team && Number.isFinite(r.gp) && r.gp > 0 && Number.isFinite(r.pen));
+    if (rows.length < 8) console.log('  NHL API: chybí očekávaná pole, dostupná pole:', Object.keys(arr[0]).join(', '));
+    else console.log(`  NHL API: sezóna ${season}, týmů ${rows.length}`);
+    return rows;
+  } catch (e) {
+    console.log('  NHL API selhalo:', String(e.message || e).split('\n')[0], '- zkouším prohlížeč');
+    return [];
+  }
+}
+
+// ===== Rozpis zápasů: všechny hokejové zápasy dne z Livesportu → data/zapasy.json =====
+// Struktura: { "aktualizovano": "ISO", "dny": { "RRRR-MM-DD": [ { "zeme": "FINSKO", "liga": "Liiga", "cas": "17:30", "domaci": "...", "hoste": "..." } ] } }
+// Uchovává se dnešek a zítřek. Skóre ani stav se neukládají, aby se soubor zbytečně neměnil.
+const SCHEDULE_FILE = path.join(__dirname, 'data', 'zapasy.json');
+const SCHEDULE_PAGES = [
+  { offset: 0, url: 'https://www.livesport.cz/hokej/' },
+  { offset: 1, url: 'https://www.livesport.cz/hokej/zitra/' },
+];
+
+// Běží uvnitř stránky Livesportu: projde nadpisy lig a zápasy ve stejném pořadí, v jakém jsou na stránce.
+function extractMatches() {
+  function clean(t) { return (t || '').replace(/[\s\u00a0]+/g, ' ').trim(); }
+  function pick(el, sels) {
+    for (var i = 0; i < sels.length; i++) { var x = el.querySelector(sels[i]); if (x && clean(x.textContent)) return x; }
+    return null;
+  }
+  var nodes = document.querySelectorAll('.wclLeagueHeader, .event__header, .event__match');
+  var out = [], zeme = '', liga = '';
+  for (var i = 0; i < nodes.length; i++) {
+    var el = nodes[i], cls = typeof el.className === 'string' ? el.className : '';
+    if (/(^|\s)event__match(\s|$)/.test(cls)) {
+      var h = pick(el, ['.event__homeParticipant', '.event__participant--home']);
+      var a = pick(el, ['.event__awayParticipant', '.event__participant--away']);
+      if (!h || !a) continue;
+      var t = pick(el, ['.event__time', '.event__stage', '.event__stage--block']);
+      out.push({ zeme: zeme, liga: liga, cas: t ? clean(t.textContent) : '', domaci: clean(h.textContent), hoste: clean(a.textContent) });
+    } else {
+      var c = pick(el, ['.event__title--type', '[class*="LeagueHeader__overline"]', '[class*="overline"]']);
+      var n = pick(el, ['.event__title--name', '[class*="LeagueHeader__headline"]', '[class*="headline"]']);
+      zeme = c ? clean(c.textContent) : '';
+      liga = n ? clean(n.textContent) : clean(el.textContent).slice(0, 60);
+    }
+  }
+  return out;
+}
+
+function normalizeMatches(raw) {
+  const seen = new Set(), out = [];
+  for (const m of raw) {
+    const t = (m.cas || '').match(/(\d{1,2}):(\d{2})\s*$/);
+    const cas = t ? `${t[1].padStart(2, '0')}:${t[2]}` : '';
+    const rec = { zeme: m.zeme, liga: m.liga, cas, domaci: m.domaci, hoste: m.hoste };
+    const k = `${rec.liga}|${rec.domaci}|${rec.hoste}`;
+    if (seen.has(k) || !rec.domaci || !rec.hoste) continue;
+    seen.add(k); out.push(rec);
+  }
+  return out;
+}
+
+// Rozehraný nebo dohraný zápas nemá na stránce čas začátku, tak ho převezmeme z předchozího běhu.
+function mergeKnownTimes(fresh, old) {
+  const known = new Map((old || []).filter((m) => m.cas).map((m) => [`${m.liga}|${m.domaci}|${m.hoste}`, m.cas]));
+  return fresh.map((m) => (m.cas ? m : { ...m, cas: known.get(`${m.liga}|${m.domaci}|${m.hoste}`) || '' }));
+}
+
+function loadSchedule() {
+  try { const j = JSON.parse(fs.readFileSync(SCHEDULE_FILE, 'utf8')); if (j && j.dny) return j; } catch (e) { /* ještě neexistuje */ }
+  return { dny: {} };
+}
+
+async function scrapeSchedule(ctx) {
+  const sched = loadSchedule();
+  const before = JSON.stringify(sched.dny);
+  for (const pg of SCHEDULE_PAGES) {
+    const day = pragueDate(pg.offset);
+    console.log(`- rozpis ${day}: ${pg.url}`);
+    const page = await ctx.newPage();
+    let raw = [];
+    try {
+      await page.goto(pg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      for (let attempt = 0; attempt < 4 && raw.length < 5; attempt++) {
+        await page.waitForTimeout(attempt === 0 ? 5000 : 4000);
+        if (attempt <= 1) await acceptCookies(page);
+        raw = await page.evaluate(extractMatches);
+      }
+      if (raw.length < 5) {
+        const info = await page.evaluate(() => {
+          const cls = new Set();
+          document.querySelectorAll('[class*="event"], [class*="League"], [class*="league"]').forEach((e) => { if (typeof e.className === 'string') e.className.split(/\s+/).forEach((c) => { if (c) cls.add(c); }); });
+          return { title: document.title, url: location.href, classes: Array.from(cls).slice(0, 60), body: (document.body ? document.body.innerText : '').replace(/\s+/g, ' ').slice(0, 300) };
+        });
+        console.log(`  DIAGNOSTIKA: titulek="${info.title}" | adresa=${info.url}`);
+        console.log(`  DIAGNOSTIKA třídy: ${info.classes.join(' ')}`);
+        console.log(`  DIAGNOSTIKA začátek stránky: ${info.body}`);
+      }
+    } catch (e) {
+      console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
+    }
+    await page.close();
+    const matches = mergeKnownTimes(normalizeMatches(raw), sched.dny[day]);
+    if (matches.length >= 5) {
+      sched.dny[day] = matches;
+      const byLeague = {};
+      matches.forEach((m) => { const k = `${m.zeme}: ${m.liga}`; byLeague[k] = (byLeague[k] || 0) + 1; });
+      console.log(`  nalezeno ${matches.length} zápasů v ${Object.keys(byLeague).length} soutěžích`);
+      Object.keys(byLeague).forEach((k) => console.log(`    ${k}: ${byLeague[k]}`));
+    } else {
+      console.log(`  zápasy se nenašly (${matches.length}), ponechávám předchozí data dne ${day}`);
+    }
+  }
+  // zahodit dny starší než dnešek
+  const keep = new Set(SCHEDULE_PAGES.map((p) => pragueDate(p.offset)));
+  Object.keys(sched.dny).forEach((d) => { if (!keep.has(d)) delete sched.dny[d]; });
+  if (JSON.stringify(sched.dny) !== before) {
+    sched.aktualizovano = new Date().toISOString();
+    fs.mkdirSync(path.dirname(SCHEDULE_FILE), { recursive: true });
+    fs.writeFileSync(SCHEDULE_FILE, JSON.stringify({ aktualizovano: sched.aktualizovano, dny: sched.dny }, null, 2) + '\n', 'utf8');
+    console.log('  uloženo do data/zapasy.json');
+  } else console.log('  data/zapasy.json beze změny');
+}
+
 // Odeslání dat probíhá uvnitř stránky tvého webu (v prohlížeči), takže projde ochranou aes.js.
 async function push(page, key, rows) {
   const r = await page.evaluate(async ({ url, payload }) => {
@@ -296,7 +446,8 @@ async function push(page, key, rows) {
     if (!lg.url || lg.url.startsWith('ZDE_')) { console.log(`- ${lg.key}: přeskočeno (není vyplněná adresa)`); continue; }
     console.log(`- ${lg.key}: ${lg.url}`);
     let rows = [];
-    if (lg.http) rows = await rowsViaHttp(lg);          // nejdřív rychle bez prohlížeče, prohlížeč je záloha
+    if (lg.rowsFn) rows = await lg.rowsFn(lg);
+    else if (lg.http) rows = await rowsViaHttp(lg);          // nejdřív rychle bez prohlížeče, prohlížeč je záloha
     if (rows.length < 8) {
       const page = await ctx.newPage();
       try {
@@ -334,6 +485,14 @@ async function push(page, key, rows) {
     }
     else console.log(`  tabulku jsem nenašel (řádků: ${rows.length}), ponechávám předchozí data`);
   }
+
+  // Rozpis zápasů z Livesportu (pražský čas a čeština, aby seděly časy i názvy)
+  try {
+    const ctxCz = await browser.newContext({ viewport: { width: 1600, height: 1400 }, userAgent: UA, locale: 'cs-CZ', timezoneId: 'Europe/Prague' });
+    await ctxCz.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => undefined }); });
+    await scrapeSchedule(ctxCz);
+    await ctxCz.close();
+  } catch (e) { console.log('Rozpis zápasů selhal:', String(e.message || e).split('\n')[0]); }
 
   await browser.close();
   writeStore(store);
