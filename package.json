@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
+    "cheerio": "^1.0.0",
     "playwright": "^1.48.0"
   }
 }
