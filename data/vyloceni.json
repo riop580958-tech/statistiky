@@ -1,0 +1,394 @@
+{
+  "ligy": {
+    "finsko": {
+      "aktualizovano": "2026-12-18T00:49:23.723Z",
+      "tymy": [
+        {
+          "team": "Ilves",
+          "gp": 34,
+          "pen": 113
+        },
+        {
+          "team": "Kärpät",
+          "gp": 29,
+          "pen": 108
+        },
+        {
+          "team": "Jokerit",
+          "gp": 32,
+          "pen": 106
+        },
+        {
+          "team": "HIFK",
+          "gp": 31,
+          "pen": 105
+        },
+        {
+          "team": "STANDINGS 2026-27",
+          "gp": 32,
+          "pen": 105
+        },
+        {
+          "team": "Live score",
+          "gp": 33,
+          "pen": 104
+        },
+        {
+          "team": "Team",
+          "gp": 33,
+          "pen": 102
+        },
+        {
+          "team": "JYP",
+          "gp": 31,
+          "pen": 100
+        },
+        {
+          "team": "JYP",
+          "gp": 33,
+          "pen": 98
+        },
+        {
+          "team": "Jukurit",
+          "gp": 31,
+          "pen": 96
+        },
+        {
+          "team": "SaiPa",
+          "gp": 34,
+          "pen": 92
+        },
+        {
+          "team": "Tappara",
+          "gp": 30,
+          "pen": 89
+        },
+        {
+          "team": "TPS",
+          "gp": 32,
+          "pen": 86
+        },
+        {
+          "team": "Kärpät",
+          "gp": 32,
+          "pen": 85
+        },
+        {
+          "team": "HPK",
+          "gp": 31,
+          "pen": 84
+        },
+        {
+          "team": "HIFK",
+          "gp": 32,
+          "pen": 78
+        },
+        {
+          "team": "Jukurit",
+          "gp": 34,
+          "pen": 76
+        }
+      ]
+    },
+    "maxaliga": {
+      "aktualizovano": "2026-12-18T00:49:31.563Z",
+      "tymy": [
+        {
+          "team": "HC Dukla Jihlava",
+          "gp": 32,
+          "pen": 157
+        },
+        {
+          "team": "VHK ROBE Vsetín",
+          "gp": 32,
+          "pen": 156
+        },
+        {
+          "team": "SC Retia Kolín",
+          "gp": 31,
+          "pen": 140
+        },
+        {
+          "team": "HC Stadion Litoměřice",
+          "gp": 31,
+          "pen": 132
+        },
+        {
+          "team": "HC Dynamo Pardubice B",
+          "gp": 32,
+          "pen": 130
+        },
+        {
+          "team": "HC Baník Sokolov",
+          "gp": 32,
+          "pen": 129
+        },
+        {
+          "team": "HC ZUBR Přerov",
+          "gp": 33,
+          "pen": 127
+        },
+        {
+          "team": "AZ Havířov",
+          "gp": 32,
+          "pen": 126
+        },
+        {
+          "team": "Piráti Chomutov",
+          "gp": 32,
+          "pen": 126
+        },
+        {
+          "team": "HC Tábor",
+          "gp": 32,
+          "pen": 123
+        },
+        {
+          "team": "RI OKNA Berani Zlín",
+          "gp": 32,
+          "pen": 123
+        },
+        {
+          "team": "HC Slavia Praha",
+          "gp": 32,
+          "pen": 122
+        },
+        {
+          "team": "Horácká Slavia Třebíč",
+          "gp": 32,
+          "pen": 120
+        },
+        {
+          "team": "HC Frýdek-Místek",
+          "gp": 33,
+          "pen": 116
+        }
+      ]
+    },
+    "rakousko": {
+      "aktualizovano": "2026-12-18T00:50:41.500Z",
+      "tymy": [
+        {
+          "team": "FTC-Telekom",
+          "gp": 28,
+          "pen": 101
+        },
+        {
+          "team": "Vienna Capitals",
+          "gp": 29,
+          "pen": 113
+        },
+        {
+          "team": "HCB Südtirol Alperia",
+          "gp": 29,
+          "pen": 114
+        },
+        {
+          "team": "Milano HC",
+          "gp": 29,
+          "pen": 114
+        },
+        {
+          "team": "EC Red Bull Salzburg",
+          "gp": 30,
+          "pen": 116
+        },
+        {
+          "team": "EC iDM Wärmepumpen VSV",
+          "gp": 28,
+          "pen": 116
+        },
+        {
+          "team": "Moser Medical Graz99ers",
+          "gp": 29,
+          "pen": 118
+        },
+        {
+          "team": "HC Falkensteiner Pustertal",
+          "gp": 29,
+          "pen": 111
+        },
+        {
+          "team": "Steinbach Black Wings Linz",
+          "gp": 30,
+          "pen": 131
+        },
+        {
+          "team": "Olimpija Ljubljana",
+          "gp": 32,
+          "pen": 116
+        },
+        {
+          "team": "Pioneers Vorarlberg",
+          "gp": 30,
+          "pen": 81
+        },
+        {
+          "team": "EC-KAC",
+          "gp": 31,
+          "pen": 125
+        },
+        {
+          "team": "HC TIWAG Innsbruck - Die Haie",
+          "gp": 29,
+          "pen": 105
+        },
+        {
+          "team": "Hydro Fehervar AV 19",
+          "gp": 29,
+          "pen": 112
+        }
+      ]
+    },
+    "svedsko": {
+      "aktualizovano": "2026-12-18T00:50:21.645Z",
+      "tymy": [
+        {
+          "team": "Färjestad BK",
+          "gp": 23,
+          "pen": 103
+        },
+        {
+          "team": "Djurgårdens IF",
+          "gp": 24,
+          "pen": 94
+        },
+        {
+          "team": "Frölunda HC",
+          "gp": 26,
+          "pen": 91
+        },
+        {
+          "team": "Skellefteå AIK",
+          "gp": 23,
+          "pen": 83
+        },
+        {
+          "team": "Rögle BK",
+          "gp": 24,
+          "pen": 82
+        },
+        {
+          "team": "Luleå Hockey",
+          "gp": 23,
+          "pen": 80
+        },
+        {
+          "team": "Malmö Redhawks",
+          "gp": 23,
+          "pen": 77
+        },
+        {
+          "team": "Björklöven",
+          "gp": 23,
+          "pen": 74
+        },
+        {
+          "team": "Linköping HC",
+          "gp": 23,
+          "pen": 73
+        },
+        {
+          "team": "HV71",
+          "gp": 23,
+          "pen": 73
+        },
+        {
+          "team": "Örebro Hockey",
+          "gp": 24,
+          "pen": 71
+        },
+        {
+          "team": "Timrå IK",
+          "gp": 23,
+          "pen": 66
+        },
+        {
+          "team": "Brynäs IF",
+          "gp": 23,
+          "pen": 65
+        },
+        {
+          "team": "Växjö Lakers",
+          "gp": 23,
+          "pen": 57
+        }
+      ]
+    },
+    "svycarsko": {
+      "aktualizovano": "2026-12-18T00:50:29.293Z",
+      "tymy": [
+        {
+          "team": "HC Ajoie",
+          "gp": 29,
+          "pen": 98
+        },
+        {
+          "team": "Lausanne HC",
+          "gp": 29,
+          "pen": 109
+        },
+        {
+          "team": "SCRJ Lakers",
+          "gp": 29,
+          "pen": 106
+        },
+        {
+          "team": "Genève-Servette HC",
+          "gp": 29,
+          "pen": 99
+        },
+        {
+          "team": "EHC Biel-Bienne",
+          "gp": 27,
+          "pen": 97
+        },
+        {
+          "team": "Fribourg-Gottéron",
+          "gp": 27,
+          "pen": 114
+        },
+        {
+          "team": "HC Davos",
+          "gp": 28,
+          "pen": 79
+        },
+        {
+          "team": "SC Bern",
+          "gp": 28,
+          "pen": 101
+        },
+        {
+          "team": "HC Lugano",
+          "gp": 29,
+          "pen": 103
+        },
+        {
+          "team": "ZSC Lions",
+          "gp": 28,
+          "pen": 87
+        },
+        {
+          "team": "SCL Tigers",
+          "gp": 30,
+          "pen": 83
+        },
+        {
+          "team": "EHC Kloten",
+          "gp": 29,
+          "pen": 94
+        },
+        {
+          "team": "HC Ambri-Piotta",
+          "gp": 29,
+          "pen": 91
+        },
+        {
+          "team": "EV Zug",
+          "gp": 25,
+          "pen": 78
+        }
+      ]
+    }
+  }
+}
