@@ -165,6 +165,171 @@
         }
       ]
     },
+    "nhl": {
+      "aktualizovano": "2026-12-18T10:23:08.926Z",
+      "tymy": [
+        {
+          "team": "Florida Panthers",
+          "gp": 35,
+          "pen": 147
+        },
+        {
+          "team": "San Jose Sharks",
+          "gp": 38,
+          "pen": 145
+        },
+        {
+          "team": "Montréal Canadiens",
+          "gp": 35,
+          "pen": 140
+        },
+        {
+          "team": "Boston Bruins",
+          "gp": 34,
+          "pen": 136
+        },
+        {
+          "team": "Ottawa Senators",
+          "gp": 36,
+          "pen": 134
+        },
+        {
+          "team": "Utah Mammoth",
+          "gp": 37,
+          "pen": 132
+        },
+        {
+          "team": "Calgary Flames",
+          "gp": 36,
+          "pen": 129
+        },
+        {
+          "team": "Edmonton Oilers",
+          "gp": 37,
+          "pen": 126
+        },
+        {
+          "team": "Anaheim Ducks",
+          "gp": 36,
+          "pen": 126
+        },
+        {
+          "team": "New York Rangers",
+          "gp": 35,
+          "pen": 123
+        },
+        {
+          "team": "Vancouver Canucks",
+          "gp": 37,
+          "pen": 123
+        },
+        {
+          "team": "Toronto Maple Leafs",
+          "gp": 36,
+          "pen": 121
+        },
+        {
+          "team": "Philadelphia Flyers",
+          "gp": 36,
+          "pen": 119
+        },
+        {
+          "team": "Buffalo Sabres",
+          "gp": 34,
+          "pen": 119
+        },
+        {
+          "team": "Los Angeles Kings",
+          "gp": 32,
+          "pen": 116
+        },
+        {
+          "team": "Chicago Blackhawks",
+          "gp": 34,
+          "pen": 113
+        },
+        {
+          "team": "Dallas Stars",
+          "gp": 33,
+          "pen": 111
+        },
+        {
+          "team": "Minnesota Wild",
+          "gp": 36,
+          "pen": 109
+        },
+        {
+          "team": "Tampa Bay Lightning",
+          "gp": 34,
+          "pen": 108
+        },
+        {
+          "team": "Washington Capitals",
+          "gp": 32,
+          "pen": 105
+        },
+        {
+          "team": "Carolina Hurricanes",
+          "gp": 34,
+          "pen": 104
+        },
+        {
+          "team": "Colorado Avalanche",
+          "gp": 34,
+          "pen": 104
+        },
+        {
+          "team": "Winnipeg Jets",
+          "gp": 36,
+          "pen": 104
+        },
+        {
+          "team": "Pittsburgh Penguins",
+          "gp": 35,
+          "pen": 103
+        },
+        {
+          "team": "Vegas Golden Knights",
+          "gp": 35,
+          "pen": 103
+        },
+        {
+          "team": "Seattle Kraken",
+          "gp": 33,
+          "pen": 102
+        },
+        {
+          "team": "New York Islanders",
+          "gp": 34,
+          "pen": 101
+        },
+        {
+          "team": "Detroit Red Wings",
+          "gp": 34,
+          "pen": 101
+        },
+        {
+          "team": "St. Louis Blues",
+          "gp": 36,
+          "pen": 97
+        },
+        {
+          "team": "Nashville Predators",
+          "gp": 34,
+          "pen": 90
+        },
+        {
+          "team": "New Jersey Devils",
+          "gp": 35,
+          "pen": 87
+        },
+        {
+          "team": "Columbus Blue Jackets",
+          "gp": 33,
+          "pen": 87
+        }
+      ]
+    },
     "rakousko": {
       "aktualizovano": "2026-12-18T00:50:41.500Z",
       "tymy": [
