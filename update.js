@@ -1,9 +1,41 @@
 // Stáhne tabulky s vyloučeními z webů lig v pravém prohlížeči a pošle je na tvůj web (tabulka.php).
 // Spouští ho GitHub Actions podle časovače, takže nepotřebuješ zapnutý počítač.
 const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+const cheerio = require('cheerio');
 
 const ENDPOINT = (process.env.ENDPOINT || '').trim();     // např. https://statistiky.gamer.free/tabulka.php
 const TOKEN    = (process.env.PUSH_TOKEN || '').trim();   // stejný jako PUSH_TOKEN v tabulka.php
+
+// ===== Uložení dat do repozitáře (aby je šlo číst přímo z GitHubu) =====
+// Soubor: data/vyloceni.json   (veřejně na raw.githubusercontent.com/<uživatel>/<repozitář>/main/data/vyloceni.json)
+// Struktura: { "ligy": { "<key>": { "aktualizovano": "ISO čas", "tymy": [ { "team": "...", "gp": 26, "pen": 118 } ] } } }
+// "aktualizovano" se změní jen když se změní data dané ligy, takže se zbytečně necommituje.
+const DATA_FILE = path.join(__dirname, 'data', 'vyloceni.json');
+
+function loadStore() {
+  try {
+    const j = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+    if (j && j.ligy) return j;
+  } catch (e) { /* soubor ještě neexistuje */ }
+  return { ligy: {} };
+}
+
+function saveLeague(store, key, rows) {
+  const clean = rows.map(r => ({ team: r.team, gp: r.gp, pen: r.pen }));
+  const old = store.ligy[key];
+  const changed = !old || JSON.stringify(old.tymy) !== JSON.stringify(clean);
+  if (changed) store.ligy[key] = { aktualizovano: new Date().toISOString(), tymy: clean };
+  return changed;
+}
+
+function writeStore(store) {
+  fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
+  const sorted = { ligy: {} };
+  Object.keys(store.ligy).sort().forEach(k => { sorted.ligy[k] = store.ligy[k]; });
+  fs.writeFileSync(DATA_FILE, JSON.stringify(sorted, null, 2) + '\n', 'utf8');
+}
 
 /* ===== SEM VLOŽ ADRESY STRÁNEK S TABULKOU VYLOUČENÍ =====
    key   = záložka v tabulce průměrů (neměň)
@@ -11,9 +43,9 @@ const TOKEN    = (process.env.PUSH_TOKEN || '').trim();   // stejný jako PUSH_T
    click = (nepovinné) text záložky, na kterou je potřeba kliknout, aby se tabulka zobrazila */
 const LEAGUES = [
   { key: 'finsko',    url: 'https://liiga.fi/en/stats/teamstats/season?sarja=runkosarja&tilasto=rangaistukset&kaudesta=2027&kauteen=2027&sarake=2' },
-  { key: 'maxaliga',  url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
-  { key: 'cesko',     url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
-  { key: 'slovensko', url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
+  { key: 'maxaliga',  http: { gp: ['gp'], pen: ['2min'] }, url: 'https://www.hokej.cz/maxa-liga/stats-center/team-stats?season=2026&competition=7563&stats-order=p2&stats-direction=desc&stats-section=penalty' },
+  { key: 'cesko',     http: { gp: ['gp'], pen: ['2min'] }, url: 'https://www.hokej.cz/tipsport-extraliga/stats-center/team-stats?season=2026&competition=7562&stats-order=p2&stats-direction=desc&stats-section=penalty&t=614' },
+  { key: 'slovensko', http: { gp: ['z', 'gp'], pen: ['p2'] }, url: 'https://www.hockeyslovakia.sk/sk/stats/competitors/1197/tipsport-liga?StatsType=penalties&sort=Penalties2&sortdirection=1' },
   { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
   { key: 'svycarsko', url: 'https://www.nationalleague.ch/team-stat/pim' },
   { key: 'rakousko',  url: 'https://www.eishockey.at/en/game-center/ice/teams', click: 'Fair Play' },
@@ -118,6 +150,55 @@ function extractInPage() {
   return best;
 }
 
+// ===== Přímé stažení tabulky bez prohlížeče (pro weby, kde je tabulka rovnou v HTML: hokej.cz, hockeyslovakia.sk) =====
+function parseHtmlTable(html, cfg) {
+  const $ = cheerio.load(html);
+  const clean = (t) => (t || '').replace(/[\s\u00a0]+/g, ' ').trim();
+  const first = (t) => clean(t).toLowerCase().split(' ')[0];   // "P2 (Vylúčenia na 2 min)" -> "p2"
+  let best = [];
+  $('table').each((_, tb) => {
+    const trs = $(tb).find('tr').toArray();
+    if (trs.length < 5) return;
+    for (let h = 0; h < Math.min(3, trs.length); h++) {
+      const heads = $(trs[h]).find('th,td').toArray().map((c) => first($(c).text()));
+      const gi = heads.findIndex((c) => cfg.gp.includes(c));
+      const pi = heads.findIndex((c) => cfg.pen.includes(c));
+      if (gi < 0 || pi < 0) continue;
+      const rows = [];
+      for (let r = h + 1; r < trs.length; r++) {
+        const cells = $(trs[r]).find('td,th').toArray().map((c) => clean($(c).text()));
+        if (cells.length <= Math.max(gi, pi)) continue;
+        const g = Number(cells[gi].replace(',', '.')), p = Number(cells[pi].replace(',', '.'));
+        if (!Number.isFinite(g) || !Number.isFinite(p) || g <= 0 || Math.round(p) !== p) continue;
+        let team = null;
+        for (let k = 0; k < cells.length; k++) {
+          if (k !== gi && k !== pi && /[A-Za-z\u00c0-\u024f]{2}/.test(cells[k])) { team = cells[k]; break; }
+        }
+        if (team) rows.push({ team, gp: g, pen: p });
+      }
+      if (rows.length > best.length) best = rows;
+      break;
+    }
+  });
+  return best;
+}
+
+async function rowsViaHttp(lg) {
+  try {
+    const res = await fetch(lg.url, {
+      headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'cs,en;q=0.8' },
+      signal: AbortSignal.timeout(30000),
+    });
+    if (!res.ok) { console.log(`  přímé stažení: HTTP ${res.status}, zkouším prohlížeč`); return []; }
+    const rows = parseHtmlTable(await res.text(), lg.http);
+    console.log(`  přímé stažení: nalezeno řádků ${rows.length}`);
+    return rows;
+  } catch (e) {
+    console.log('  přímé stažení selhalo:', String(e.message || e).split('\n')[0], '- zkouším prohlížeč');
+    return [];
+  }
+}
+
 async function bestRows(page) {
   let best = [];
   for (const frame of page.frames()) {
@@ -180,46 +261,59 @@ async function push(page, key, rows) {
 }
 
 (async () => {
-  if (!ENDPOINT || !TOKEN) { console.log('Chybí tajné proměnné ENDPOINT nebo PUSH_TOKEN (Settings -> Secrets).'); process.exit(1); }
+  const pushEnabled = !!(ENDPOINT && TOKEN);
+  if (!pushEnabled) console.log('Chybí ENDPOINT nebo PUSH_TOKEN: data se uloží jen do data/vyloceni.json, na web se posílat nebudou.');
+  const store = loadStore();
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 1400 }, userAgent: UA, locale: 'en-US' });
   let okCount = 0;
 
   // Stránka tvého webu: otevře se jako běžný prohlížeč, projde kontrolou aes.js a z ní se pak posílají data.
   const pushPage = await ctx.newPage();
-  for (let i = 0; i < 4; i++) {
-    try { await pushPage.goto(ENDPOINT + '?i=1', { waitUntil: 'domcontentloaded', timeout: 60000 }); } catch (e) {}
-    await pushPage.waitForTimeout(4000);
-    const html = await pushPage.content();
-    if (!html.includes('aes.js')) { console.log('Kontrola serveru prošla.'); break; }
-    console.log('Kontrola serveru ještě neprošla, zkouším znovu...');
+  if (pushEnabled) {
+    for (let i = 0; i < 4; i++) {
+      try { await pushPage.goto(ENDPOINT + '?i=1', { waitUntil: 'domcontentloaded', timeout: 60000 }); } catch (e) {}
+      await pushPage.waitForTimeout(4000);
+      const html = await pushPage.content();
+      if (!html.includes('aes.js')) { console.log('Kontrola serveru prošla.'); break; }
+      console.log('Kontrola serveru ještě neprošla, zkouším znovu...');
+    }
   }
 
   for (const lg of LEAGUES) {
     if (!lg.url || lg.url.startsWith('ZDE_')) { console.log(`- ${lg.key}: přeskočeno (není vyplněná adresa)`); continue; }
     console.log(`- ${lg.key}: ${lg.url}`);
-    const page = await ctx.newPage();
     let rows = [];
-    try {
-      const resp = await page.goto(lg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
-      if (resp && resp.status() >= 400) console.log(`  stránka vrátila HTTP ${resp.status()}`);
-      for (let attempt = 0; attempt < 4 && rows.length < 8; attempt++) {
-        await page.waitForTimeout(attempt === 0 ? 6000 : 5000);
-        if (attempt <= 1) await acceptCookies(page);
-        if (lg.click && attempt === 1) {
-          try { await page.getByText(new RegExp('^\\s*' + lg.click + '\\s*$', 'i')).first().click({ timeout: 5000 }); } catch (e) { console.log('  záložku se nepodařilo kliknout'); }
+    if (lg.http) rows = await rowsViaHttp(lg);          // nejdřív rychle bez prohlížeče, prohlížeč je záloha
+    if (rows.length < 8) {
+      const page = await ctx.newPage();
+      try {
+        const resp = await page.goto(lg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+        if (resp && resp.status() >= 400) console.log(`  stránka vrátila HTTP ${resp.status()}`);
+        for (let attempt = 0; attempt < 4 && rows.length < 8; attempt++) {
+          await page.waitForTimeout(attempt === 0 ? 6000 : 5000);
+          if (attempt <= 1) await acceptCookies(page);
+          if (lg.click && attempt === 1) {
+            try { await page.getByText(new RegExp('^\\s*' + lg.click + '\\s*$', 'i')).first().click({ timeout: 5000 }); } catch (e) { console.log('  záložku se nepodařilo kliknout'); }
+          }
+          rows = await bestRows(page);
         }
-        rows = await bestRows(page);
+        if (rows.length < 8) await diagnose(page);
+      } catch (e) {
+        console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
       }
-      if (rows.length < 8) await diagnose(page);
-    } catch (e) {
-      console.log('  chyba při načtení:', String(e.message || e).split('\n')[0]);
+      await page.close();
     }
-    await page.close();
-    if (rows.length >= 8) { if (await push(pushPage, lg.key, rows)) okCount++; }
-    else console.log(`  tabulku jsem nenašel (řádků: ${rows.length})`);
+    if (rows.length >= 8) {
+      const changed = saveLeague(store, lg.key, rows);
+      console.log(`  uloženo do data/vyloceni.json (${rows.length} týmů, ${changed ? 'změna' : 'beze změny'})`);
+      okCount++;
+      if (pushEnabled) await push(pushPage, lg.key, rows);
+    }
+    else console.log(`  tabulku jsem nenašel (řádků: ${rows.length}), ponechávám předchozí data`);
   }
 
   await browser.close();
-  console.log(`Hotovo, aktualizováno lig: ${okCount}`);
+  writeStore(store);
+  console.log(`Hotovo, načteno lig: ${okCount}`);
 })();
