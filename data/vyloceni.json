@@ -91,87 +91,87 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-19T18:21:33.987Z",
+      "aktualizovano": "2026-12-19T21:40:27.688Z",
       "tymy": [
         {
           "team": "HC Dukla Jihlava",
-          "gp": 32,
-          "pen": 157
+          "gp": 33,
+          "pen": 161
         },
         {
           "team": "VHK ROBE Vsetín",
-          "gp": 32,
-          "pen": 156
+          "gp": 33,
+          "pen": 159
         },
         {
           "team": "SC Retia Kolín",
           "gp": 32,
-          "pen": 140
+          "pen": 145
         },
         {
           "team": "HC Stadion Litoměřice",
-          "gp": 31,
-          "pen": 132
+          "gp": 32,
+          "pen": 135
         },
         {
           "team": "HC Dynamo Pardubice B",
           "gp": 33,
-          "pen": 130
+          "pen": 133
         },
         {
           "team": "HC Baník Sokolov",
           "gp": 33,
-          "pen": 129
+          "pen": 132
         },
         {
           "team": "HC ZUBR Přerov",
           "gp": 34,
-          "pen": 127
-        },
-        {
-          "team": "AZ Havířov",
-          "gp": 32,
-          "pen": 126
+          "pen": 131
         },
         {
           "team": "Piráti Chomutov",
           "gp": 33,
-          "pen": 126
+          "pen": 130
+        },
+        {
+          "team": "AZ Havířov",
+          "gp": 33,
+          "pen": 129
         },
         {
           "team": "HC Tábor",
-          "gp": 32,
-          "pen": 123
+          "gp": 33,
+          "pen": 129
         },
         {
           "team": "RI OKNA Berani Zlín",
           "gp": 33,
-          "pen": 123
+          "pen": 127
         },
         {
-          "team": "HC Slavia Praha",
-          "gp": 32,
-          "pen": 122
+          "team": "Horácká Slavia Třebíč",
+          "gp": 33,
+          "pen": 125
         },
         {
           "team": "Podívejte se na našich 117 partnerů",
           "gp": 33,
-          "pen": 120
+          "pen": 124
         },
         {
           "team": "HC Frýdek-Místek",
           "gp": 34,
-          "pen": 116
+          "pen": 120
         }
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-19T07:51:04.423Z",
+      "aktualizovano": "2026-12-19T21:43:06.129Z",
       "tymy": [
         {
           "team": "Florida Panthers",
-          "gp": 35,
-          "pen": 147
+          "gp": 36,
+          "pen": 150
         },
         {
           "team": "Montréal Canadiens",
@@ -184,14 +184,14 @@
           "pen": 145
         },
         {
+          "team": "Boston Bruins",
+          "gp": 35,
+          "pen": 142
+        },
+        {
           "team": "Ottawa Senators",
           "gp": 37,
           "pen": 139
-        },
-        {
-          "team": "Boston Bruins",
-          "gp": 34,
-          "pen": 136
         },
         {
           "team": "Utah Mammoth",
@@ -200,8 +200,8 @@
         },
         {
           "team": "Calgary Flames",
-          "gp": 36,
-          "pen": 129
+          "gp": 37,
+          "pen": 130
         },
         {
           "team": "Anaheim Ducks",
@@ -320,8 +320,8 @@
         },
         {
           "team": "New Jersey Devils",
-          "gp": 35,
-          "pen": 87
+          "gp": 36,
+          "pen": 91
         },
         {
           "team": "Columbus Blue Jackets",
@@ -331,7 +331,7 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-18T22:11:21.699Z",
+      "aktualizovano": "2026-12-19T21:42:58.799Z",
       "tymy": [
         {
           "team": "FTC-Telekom",
@@ -350,8 +350,8 @@
         },
         {
           "team": "Milano HC",
-          "gp": 29,
-          "pen": 114
+          "gp": 30,
+          "pen": 119
         },
         {
           "team": "EC iDM Wärmepumpen VSV",
@@ -364,14 +364,14 @@
           "pen": 121
         },
         {
-          "team": "Moser Medical Graz99ers",
-          "gp": 29,
-          "pen": 118
-        },
-        {
           "team": "HC Falkensteiner Pustertal",
           "gp": 30,
           "pen": 118
+        },
+        {
+          "team": "Moser Medical Graz99ers",
+          "gp": 30,
+          "pen": 123
         },
         {
           "team": "Olimpija Ljubljana",
@@ -406,7 +406,7 @@
       ]
     },
     "svedsko": {
-      "aktualizovano": "2026-12-19T18:23:44.490Z",
+      "aktualizovano": "2026-12-19T21:42:37.731Z",
       "tymy": [
         {
           "team": "Färjestad BK",
@@ -424,14 +424,14 @@
           "pen": 95
         },
         {
+          "team": "Skellefteå AIK",
+          "gp": 24,
+          "pen": 88
+        },
+        {
           "team": "Rögle BK",
           "gp": 25,
           "pen": 87
-        },
-        {
-          "team": "Skellefteå AIK",
-          "gp": 23,
-          "pen": 83
         },
         {
           "team": "Luleå Hockey",
@@ -440,8 +440,8 @@
         },
         {
           "team": "Malmö Redhawks",
-          "gp": 23,
-          "pen": 77
+          "gp": 24,
+          "pen": 82
         },
         {
           "team": "HV71",
@@ -450,18 +450,18 @@
         },
         {
           "team": "Björklöven",
-          "gp": 23,
-          "pen": 74
-        },
-        {
-          "team": "Linköping HC",
-          "gp": 23,
-          "pen": 73
+          "gp": 24,
+          "pen": 76
         },
         {
           "team": "Örebro Hockey",
+          "gp": 25,
+          "pen": 76
+        },
+        {
+          "team": "Linköping HC",
           "gp": 24,
-          "pen": 71
+          "pen": 75
         },
         {
           "team": "Brynäs IF",
@@ -470,8 +470,8 @@
         },
         {
           "team": "Timrå IK",
-          "gp": 23,
-          "pen": 66
+          "gp": 24,
+          "pen": 69
         },
         {
           "team": "Växjö Lakers",
@@ -481,77 +481,77 @@
       ]
     },
     "svycarsko": {
-      "aktualizovano": "2026-12-18T22:11:09.511Z",
+      "aktualizovano": "2026-12-19T21:42:46.069Z",
       "tymy": [
         {
           "team": "HC Ajoie",
-          "gp": 30,
-          "pen": 100
+          "gp": 31,
+          "pen": 103
         },
         {
           "team": "Lausanne HC",
-          "gp": 30,
-          "pen": 111
-        },
-        {
-          "team": "SCRJ Lakers",
-          "gp": 30,
-          "pen": 111
-        },
-        {
-          "team": "Genève-Servette HC",
-          "gp": 30,
-          "pen": 104
+          "gp": 31,
+          "pen": 114
         },
         {
           "team": "EHC Biel-Bienne",
-          "gp": 28,
-          "pen": 98
-        },
-        {
-          "team": "Fribourg-Gottéron",
-          "gp": 28,
-          "pen": 118
-        },
-        {
-          "team": "HC Davos",
           "gp": 29,
-          "pen": 83
+          "pen": 101
         },
         {
-          "team": "SC Bern",
-          "gp": 29,
+          "team": "SCRJ Lakers",
+          "gp": 31,
+          "pen": 115
+        },
+        {
+          "team": "Genève-Servette HC",
+          "gp": 31,
           "pen": 105
         },
         {
-          "team": "HC Lugano",
-          "gp": 30,
-          "pen": 106
+          "team": "Fribourg-Gottéron",
+          "gp": 29,
+          "pen": 121
         },
         {
-          "team": "ZSC Lions",
-          "gp": 29,
-          "pen": 92
+          "team": "HC Davos",
+          "gp": 30,
+          "pen": 87
         },
         {
           "team": "EHC Kloten",
+          "gp": 31,
+          "pen": 101
+        },
+        {
+          "team": "SC Bern",
           "gp": 30,
-          "pen": 99
+          "pen": 107
+        },
+        {
+          "team": "HC Lugano",
+          "gp": 31,
+          "pen": 108
+        },
+        {
+          "team": "ZSC Lions",
+          "gp": 30,
+          "pen": 97
         },
         {
           "team": "SCL Tigers",
-          "gp": 31,
-          "pen": 85
-        },
-        {
-          "team": "EV Zug",
-          "gp": 26,
-          "pen": 84
+          "gp": 32,
+          "pen": 88
         },
         {
           "team": "HC Ambri-Piotta",
-          "gp": 30,
-          "pen": 93
+          "gp": 31,
+          "pen": 98
+        },
+        {
+          "team": "EV Zug",
+          "gp": 27,
+          "pen": 86
         }
       ]
     }
