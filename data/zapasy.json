@@ -1,1275 +1,6 @@
 {
-  "aktualizovano": "2026-12-18T18:25:55.251Z",
+  "aktualizovano": "2026-12-19T01:42:37.169Z",
   "dny": {
-    "2026-12-18": [
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "České Budějovice",
-        "hoste": "Mladá Boleslav"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Plzeň",
-        "hoste": "Liberec"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kometa Brno",
-        "hoste": "Litvínov"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Olomouc",
-        "hoste": "Sparta Praha"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Pardubice",
-        "hoste": "Mountfield HK"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "IFK Helsinki",
-        "hoste": "Lukko"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jukurit",
-        "hoste": "Jokerit"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "JYP",
-        "hoste": "Ässät"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Pelicans",
-        "hoste": "TPS Turku"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "SaiPa",
-        "hoste": "Hämeenlinna"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Tappara",
-        "hoste": "KalPa"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Augsburg",
-        "hoste": "Krefeld"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Eisbären Berlín",
-        "hoste": "Norimberk"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Iserlohn",
-        "hoste": "Mnichov"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Mannheim",
-        "hoste": "Frankfurt"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Straubing",
-        "hoste": "Bremerhaven"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Wolfsburg",
-        "hoste": "Schwenninger"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "B. Bystrica",
-        "hoste": "Zvolen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Poprad",
-        "hoste": "Spišská N. Ves"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Žilina",
-        "hoste": "Trenčín"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lip. Mikuláš",
-        "hoste": "Michalovce"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Nitra",
-        "hoste": "Slovan Bratislava"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Prešov",
-        "hoste": "Košice"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Boston Bruins",
-        "hoste": "St. Louis Blues"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Columbus Blue Jackets",
-        "hoste": "Seattle Kraken"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Pittsburgh Penguins",
-        "hoste": "Los Angeles Kings"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Tampa Bay Lightning",
-        "hoste": "Calgary Flames"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Washington Capitals",
-        "hoste": "Detroit Red Wings"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "New Jersey Devils",
-        "hoste": "Toronto Maple Leafs"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Edmonton Oilers",
-        "hoste": "Dallas Stars"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Utah Mammoth",
-        "hoste": "Carolina Hurricanes"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Ottawa Senators",
-        "hoste": "Chicago Blackhawks"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Charleroi",
-        "hoste": "Beaufort"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Nový Jičín",
-        "hoste": "Technika Brno"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Třinec U20",
-        "hoste": "Pardubice U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Herlev",
-        "hoste": "Frederikshavn"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Aalborg",
-        "hoste": "Esbjerg"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Herning",
-        "hoste": "Sonderjyske"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rodovre",
-        "hoste": "Odense"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jesenice",
-        "hoste": "Merano"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Crvena zvezda",
-        "hoste": "Slavija"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hermes",
-        "hoste": "TUTO"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "IPK",
-        "hoste": "RoKi"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "K-Vantaa",
-        "hoste": "Pyry"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "JHT",
-        "hoste": "Virkia"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jarvenpaa",
-        "hoste": "Laser HT"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Urho",
-        "hoste": "S-Kiekko"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "KalPa U20",
-        "hoste": "TPS U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "KooKoo U20",
-        "hoste": "IFK Helsinki U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Sport U20",
-        "hoste": "RoKi U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lukko U20",
-        "hoste": "Ilves U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hämeenlinna U20",
-        "hoste": "SaiPa U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jokerit U20",
-        "hoste": "Kärpät U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kiekko-Espoo U20",
-        "hoste": "Tappara U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hämeenlinna Ž",
-        "hoste": "IFK Helsinki Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Nice",
-        "hoste": "Amiens"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rouen",
-        "hoste": "Briancon"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Chamonix Mont-Blanc",
-        "hoste": "Gap"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Bordeaux",
-        "hoste": "Anglet"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Marseille",
-        "hoste": "Cergy-Pontoise"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Angers",
-        "hoste": "Grenoble"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Barrie Colts",
-        "hoste": "Brampton Steelheads"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "North Bay Battalion",
-        "hoste": "Guelph Storm"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Peterborough Petes",
-        "hoste": "Niagara IceDogs"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Saginaw Spirit",
-        "hoste": "Soo Greyhounds"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Victoria Royals",
-        "hoste": "Vancouver Giants"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Moncton Wildcats",
-        "hoste": "Halifax Mooseheads"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Drummondville Voltigeurs",
-        "hoste": "Rouyn-Noranda Huskies"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rimouski Oceanic",
-        "hoste": "Baie-Comeau Drakkar"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Shawinigan Cataractes",
-        "hoste": "Val-d'Or Foreurs"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Nomad Astana",
-        "hoste": "Karaganda"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kokshetau",
-        "hoste": "Gornyak Rudny"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kulager",
-        "hoste": "Torpedo"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Csíkszereda",
-        "hoste": "Budapešť Akadémia"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Fenestela",
-        "hoste": "Feha19"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Gyergyoi",
-        "hoste": "DEAC"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "DAB",
-        "hoste": "Brašov"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Újpest",
-        "hoste": "DVTK"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Bad Nauheim",
-        "hoste": "Rosenheim"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Bietigheim/Bissingen",
-        "hoste": "Kassel"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Crimmitschau",
-        "hoste": "Lausitzer Fuchse"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Landshut",
-        "hoste": "Dresdner Eislowen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Memmingen",
-        "hoste": "Ravensburg"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Regensburg",
-        "hoste": "Freiburg"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Weiden",
-        "hoste": "Düsseldorf"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Fuchse Duisburg",
-        "hoste": "Trappers"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Erfurt",
-        "hoste": "Neuwied"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Halle",
-        "hoste": "Herner"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hammer Eisbaren",
-        "hoste": "Herford"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hannover",
-        "hoste": "EC Hannover"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rostock",
-        "hoste": "Lipsko"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "HC Tigers",
-        "hoste": "Heilbronner"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kaufbeuren",
-        "hoste": "Fussen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lindau",
-        "hoste": "Peiting"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Passau",
-        "hoste": "Hochstadt"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Riessersee",
-        "hoste": "Tolzer Lowen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Selber Wölfe",
-        "hoste": "Erding"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Stuttgart",
-        "hoste": "Deggendorf"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Trappers B",
-        "hoste": "Hertogenbosch"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Nijmegen",
-        "hoste": "Groningen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Den Haag",
-        "hoste": "Amsterdam Tigers"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Zoetermeer",
-        "hoste": "Kemphanen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Tychy",
-        "hoste": "Sanok"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Bytom",
-        "hoste": "Zaglebie"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Krakow",
-        "hoste": "Katowice"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Unia Oswiecim",
-        "hoste": "Torun"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jastrzebie",
-        "hoste": "MMKS Podhale"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Ferencváros",
-        "hoste": "Valpusteria"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Fehervar AV19",
-        "hoste": "Vorarlberg"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Innsbruck",
-        "hoste": "Klagenfurt"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Salzburg",
-        "hoste": "Linec"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Villach",
-        "hoste": "Bolzano"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lada",
-        "hoste": "Čerepovec"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kazaň",
-        "hoste": "Nižněkamsk"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kurgan",
-        "hoste": "Dyn. Altay"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Magnitka Magnitogorsk",
-        "hoste": "Orsk"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Perm",
-        "hoste": "CSK VVS"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Bars",
-        "hoste": "Voroněž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Irbis",
-        "hoste": "Avto"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Snezhnye Barsy",
-        "hoste": "Red Mashine Atlant"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Chaika",
-        "hoste": "Belye Medvedi"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Krasnaya Armiya",
-        "hoste": "MHC Spartak MAH"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Loko-76",
-        "hoste": "Reaktor"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Sputnik Almeťjevsk",
-        "hoste": "AKM-Junior"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Din. Petrohrad",
-        "hoste": "SKA-1946"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kaluga",
-        "hoste": "Metallurg Čerepovec"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Red Mashine Atlant",
-        "hoste": "Dinamo 576"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Sverdlovsk Region Ž",
-        "hoste": "Ufa Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Beliye Medvedi Ž",
-        "hoste": "Khimik Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Skalica",
-        "hoste": "Nové Zámky"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Trnava",
-        "hoste": "TEBS Bratislava"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Dubnica",
-        "hoste": "Žiar n. Hronom"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "HK Detva",
-        "hoste": "Pov. Bystrica"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Humenné",
-        "hoste": "Martin"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Topoľčany",
-        "hoste": "HK Levice"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Švýcarsko U20",
-        "hoste": "Německo U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Oskarshamn",
-        "hoste": "Leksand"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "AIK",
-        "hoste": "Vasteras"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Almtuna",
-        "hoste": "Kalmar"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Modo",
-        "hoste": "BIK Karlskoga"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Ostersund",
-        "hoste": "Nybro"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Vimmerby",
-        "hoste": "Visby-Roma"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Mora",
-        "hoste": "Sodertalje"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Jarfalla",
-        "hoste": "Surahammar"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kalix",
-        "hoste": "Piteå"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Kiruna",
-        "hoste": "Asploven"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lindloven",
-        "hoste": "Sundsvall"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Norrtalje",
-        "hoste": "Väsby"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Sollentuna",
-        "hoste": "Enkoping"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Stromsbro IF",
-        "hoste": "Arlanda"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Vallentuna",
-        "hoste": "Borlange"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Grastorps",
-        "hoste": "Tingsryd"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Grums",
-        "hoste": "Hanvikens"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Mariestad",
-        "hoste": "Dalen"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Morrums GoIS",
-        "hoste": "Troja/Ljungby"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Tranås",
-        "hoste": "Halmstad"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Vastervik",
-        "hoste": "Vita Hasten"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rögle U20",
-        "hoste": "Sodertalje U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Huddinge U20",
-        "hoste": "Djurgården U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Timra U20",
-        "hoste": "Brynäs U20"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Linköping Ž",
-        "hoste": "Djurgården Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "SDE HF Ž",
-        "hoste": "Luleå Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Ajoie",
-        "hoste": "Kloten"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Biel",
-        "hoste": "Ambri-Piotta"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Curych",
-        "hoste": "Bern"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Fribourg",
-        "hoste": "Davos"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Langnau",
-        "hoste": "Lausanne"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Lugano",
-        "hoste": "Zug"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Rapperswil-Jona",
-        "hoste": "Servette"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Basilej",
-        "hoste": "Arosa"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Chaux-de-Fonds",
-        "hoste": "Visp"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Olten",
-        "hoste": "Bellinzona Snakes"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Thurgau",
-        "hoste": "Lions"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Chur",
-        "hoste": "Sierre"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Orlando Solar Bears",
-        "hoste": "Savannah Ghost Pirates"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Baton Rouge Kingfish",
-        "hoste": "Columbus River Dragons"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Macon Mayhem",
-        "hoste": "Pee Dee IceCats"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Hamilton Havoc Ž",
-        "hoste": "San Jose Sea Lions Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Minnesota Frost Ž",
-        "hoste": "Vancouver Goldeneyes Ž"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Cardiff",
-        "hoste": "Sheffield"
-      },
-      {
-        "zeme": "",
-        "liga": "",
-        "cas": "",
-        "domaci": "Glasgow",
-        "hoste": "Manchester"
-      }
-    ],
     "2026-12-19": [
       {
         "zeme": "",
@@ -2102,7 +833,7 @@
         "liga": "",
         "cas": "",
         "domaci": "Halifax Mooseheads",
-        "hoste": "Newfoundland Regiment"
+        "hoste": "Newfoundland RegimentGÓL"
       },
       {
         "zeme": "",
@@ -3125,6 +1856,1415 @@
         "cas": "",
         "domaci": "Sheffield",
         "hoste": "Coventry"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Litvínov",
+        "hoste": "Pardubice"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Třinec",
+        "hoste": "Kometa Brno"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Liberec",
+        "hoste": "Vítkovice"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mladá Boleslav",
+        "hoste": "Karlovy Vary"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mountfield HK",
+        "hoste": "České Budějovice"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sparta Praha",
+        "hoste": "Kladno"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Olomouc",
+        "hoste": "Plzeň"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Jokerit",
+        "hoste": "SaiPa"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Augsburg",
+        "hoste": "Bremerhaven"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Eisbären Berlín",
+        "hoste": "Ingolstadt"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Kolín n. R.",
+        "hoste": "Mannheim"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mnichov",
+        "hoste": "Krefeld"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Norimberk",
+        "hoste": "Straubing"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Schwenninger",
+        "hoste": "Iserlohn"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Frankfurt",
+        "hoste": "Wolfsburg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Trenčín",
+        "hoste": "B. Bystrica"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Košice",
+        "hoste": "Poprad"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Slovan Bratislava",
+        "hoste": "Zvolen"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Prešov",
+        "hoste": "Michalovce"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Nitra",
+        "hoste": "Žilina"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Columbus Blue Jackets",
+        "hoste": "Los Angeles Kings"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Minnesota Wild",
+        "hoste": "Montreal Canadiens"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Toronto Maple Leafs",
+        "hoste": "Tampa Bay Lightning"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Washington Capitals",
+        "hoste": "St. Louis Blues"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Winnipeg Jets",
+        "hoste": "Dallas Stars"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Vancouver Canucks",
+        "hoste": "San Jose Sharks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Chicago Blackhawks",
+        "hoste": "Ottawa Senators"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Boston Bruins",
+        "hoste": "Philadelphia Flyers"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Detroit Red Wings",
+        "hoste": "Tampa Bay Lightning"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Luxembourg Foxes",
+        "hoste": "Beaufort"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Antwerp",
+        "hoste": "Hasselt"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Antwerp",
+        "hoste": "Heylen 2"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Heylen",
+        "hoste": "Leuven"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lida",
+        "hoste": "Lokomotiv Orsha"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Zhlobin",
+        "hoste": "Molodechno"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Neman Grodno",
+        "hoste": "Brest"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Odense",
+        "hoste": "Herlev"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Valk 494",
+        "hoste": "Everest"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Vipiteno",
+        "hoste": "Ritten"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Záhřeb",
+        "hoste": "IH PRO STARS"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Slavija",
+        "hoste": "Crvena zvezda"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hunters",
+        "hoste": "SaPKo"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Titaanit",
+        "hoste": "Muik Hockey"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Jarvenpaa",
+        "hoste": "Riemu"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "LeKi",
+        "hoste": "Laser HT"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Ilves Ž",
+        "hoste": "Kärpät Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Pelicans Ž",
+        "hoste": "TPS Turku Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Kiekko-Espoo Ž",
+        "hoste": "GHC Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Angers",
+        "hoste": "Briancon"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Nice",
+        "hoste": "Anglet"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Rouen",
+        "hoste": "Cergy-Pontoise"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Grenoble",
+        "hoste": "Amiens"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Gap",
+        "hoste": "Marseille"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Chamonix Mont-Blanc",
+        "hoste": "Bordeaux"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Erie Otters",
+        "hoste": "Sarnia Sting"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Niagara IceDogs",
+        "hoste": "Kingston Frontenacs"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Owen Sound Attack",
+        "hoste": "Sudbury Wolves"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Saginaw Spirit",
+        "hoste": "Flint Firebirds"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Windsor Spitfires",
+        "hoste": "London Knights"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Barrie Colts",
+        "hoste": "Brantford Bulldogs"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Moose Jaw Warriors",
+        "hoste": "Regina Pats"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Kelowna Rockets",
+        "hoste": "Wenatchee Wild"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Spokane Chiefs",
+        "hoste": "Tri-City Americans"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Assurancia Thetford",
+        "hoste": "3L Riviere-du-Loup"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mariners Manotick",
+        "hoste": "Bataillon St-Hyacinthe"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Aktobe",
+        "hoste": "Almaty"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Beibarys Atyrau",
+        "hoste": "Pavlodar"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mogo",
+        "hoste": "Energija Elektrenai"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Gyergyoi",
+        "hoste": "Feha19"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Újpest",
+        "hoste": "Brašov"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Csíkszereda",
+        "hoste": "DEAC"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Kassel",
+        "hoste": "Crimmitschau"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Dresdner Eislowen",
+        "hoste": "Bietigheim/Bissingen"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lausitzer Fuchse",
+        "hoste": "Memmingen"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Ravensburg",
+        "hoste": "Bad Nauheim"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Rosenheim",
+        "hoste": "Düsseldorf"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Freiburg",
+        "hoste": "Landshut"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Weiden",
+        "hoste": "Regensburg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Trappers",
+        "hoste": "Hannover"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lipsko",
+        "hoste": "Fuchse Duisburg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Herford",
+        "hoste": "Rostock"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Herner",
+        "hoste": "Erfurt"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "EC Hannover",
+        "hoste": "Halle"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Neuwied",
+        "hoste": "Hammer Eisbaren"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Tolzer Lowen",
+        "hoste": "Passau"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Erding",
+        "hoste": "Lindau"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fussen",
+        "hoste": "HC Tigers"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hochstadt",
+        "hoste": "Stuttgart"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Peiting",
+        "hoste": "Selber Wölfe"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Heilbronner",
+        "hoste": "Kaufbeuren"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Deggendorf",
+        "hoste": "Riessersee"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Heerenveen",
+        "hoste": "Dordrecht"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Geleen",
+        "hoste": "Zoetermeer"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Bytom",
+        "hoste": "Unia Oswiecim"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Jastrzebie",
+        "hoste": "Torun"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Krakow",
+        "hoste": "Zaglebie"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "MMKS Podhale",
+        "hoste": "Tychy"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Ferencváros",
+        "hoste": "Villach"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fehervar AV19",
+        "hoste": "Valpusteria"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Vídeň",
+        "hoste": "Salzburg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Milano",
+        "hoste": "Graz"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Klagenfurt",
+        "hoste": "Vorarlberg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Linec",
+        "hoste": "Innsbruck"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Bolzano",
+        "hoste": "HK Olimpija"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sapientia U23",
+        "hoste": "Sportul Studentesc"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "CSM Galati",
+        "hoste": "Steaua Bukurešť"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lada",
+        "hoste": "Nižněkamsk"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Magnitogorsk",
+        "hoste": "Jekatěrinburg"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Čerepovec",
+        "hoste": "Petrohrad"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Perm",
+        "hoste": "Almeťjevsk"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Toros Něftěkamsk",
+        "hoste": "CSK VVS"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Ťumeň",
+        "hoste": "Dyn. Altay"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Omskie Yastreby",
+        "hoste": "Krasnoyarskie Rysi"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Krasnaya Armiya",
+        "hoste": "Mikhaylov Academy U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Loko",
+        "hoste": "Sakhalinskie Akuly"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Angarsk",
+        "hoste": "Rjazaň"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Arktika",
+        "hoste": "Granit"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Dinamo Karelia",
+        "hoste": "Voevoda Podolsk"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Dizelist",
+        "hoste": "HK Samara"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Tambov",
+        "hoste": "Kristall BDK"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Bobrov",
+        "hoste": "HC Rostov"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Proton",
+        "hoste": "Belgorod"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sverdlovsk Region Ž",
+        "hoste": "Ufa Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Beliye Medvedi Ž",
+        "hoste": "Khimik Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hamuliakovo B",
+        "hoste": "Púchov"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sabinov",
+        "hoste": "Brezno"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Německo U20",
+        "hoste": "Lotyšsko U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Malmo U20",
+        "hoste": "Linköping U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Örebro U20",
+        "hoste": "Frölunda U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Luleå U20",
+        "hoste": "Skellefteå U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Västerås U20",
+        "hoste": "HV 71 U20"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "HV 71 Ž",
+        "hoste": "Luleå Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Frölunda Ž",
+        "hoste": "Linköping Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lions",
+        "hoste": "Basilej"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sierre",
+        "hoste": "Olten"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Bellinzona Snakes",
+        "hoste": "Chaux-de-Fonds"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Visp",
+        "hoste": "Chur"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Yukselis",
+        "hoste": "Istanbul BB"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Zeytinburnu Istanbul",
+        "hoste": "Kocaeli"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sokil Kyjev",
+        "hoste": "Bohuslavski Shershni"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Belleville Senators",
+        "hoste": "Utica Comets"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Cleveland Monsters",
+        "hoste": "Syracuse Crunch"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Grand Rapids Griffins",
+        "hoste": "Milwaukee Admirals"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hershey Bears",
+        "hoste": "Wilkes-Barre/Scranton"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Iowa Wild",
+        "hoste": "Lehigh Valley Phantoms"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Providence Bruins",
+        "hoste": "Hartford Wolf Pack"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Texas Stars",
+        "hoste": "Chicago Wolves"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Colorado Eagles",
+        "hoste": "Tucson Roadrunners"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Henderson Silver Knights",
+        "hoste": "Ontario Reign"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "San Diego Gulls",
+        "hoste": "Coachella Valley Firebirds"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Bakersfield Condors",
+        "hoste": "San Jose Barracuda"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Charlotte Checkers",
+        "hoste": "Springfield Thunderbirds"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Calgary Wranglers",
+        "hoste": "Abbotsford Canucks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hamilton Hammers",
+        "hoste": "Laval Rocket"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Hartford Wolf Pack",
+        "hoste": "Providence Bruins"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Rockford IceHogs",
+        "hoste": "Grand Rapids Griffins"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Maine Mariners",
+        "hoste": "Reading Royals"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Worcester Railers",
+        "hoste": "Trenton Ironhawks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Florida Everblades",
+        "hoste": "Jacksonville IceMen"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Kansas City",
+        "hoste": "Idaho Steelheads"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Atlanta Gladiators",
+        "hoste": "Greenville Swamp Rabbits"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Wheeling Nailers",
+        "hoste": "Cincinnati Cyclones"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Toledo Walleye",
+        "hoste": "Bloomington Bison"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fort Wayne Komets",
+        "hoste": "Indy Fuel"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Tulsa Oilers",
+        "hoste": "New Mexico Goatheads"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Allen Americans",
+        "hoste": "Rapid City Rush"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Tahoe Knight Monsters",
+        "hoste": "Wichita Thunder"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Adirondack Thunder",
+        "hoste": "Trenton Ironhawks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Greensboro Gargoyles",
+        "hoste": "South Carolina Stingrays"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Savannah Ghost Pirates",
+        "hoste": "Orlando Solar Bears"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fort Wayne Komets",
+        "hoste": "Kalamazoo Wings"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Twin City Thunderbirds",
+        "hoste": "Blue Ridge Bobcats"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Motor City Rockers",
+        "hoste": "Indiana Sentinels"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Binghamton Black Bears",
+        "hoste": "Watertown Wolves"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Danbury Hat Tricks",
+        "hoste": "Port Huron Prowlers"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Mid-South Monarchs",
+        "hoste": "Minnesota Northern Lights"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Monroe Moccasins",
+        "hoste": "Oceanside Shock"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Baton Rouge Kingfish",
+        "hoste": "Columbus River Dragons"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fresno Falcons",
+        "hoste": "Topeka Scarecrows"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Stockton Thunder",
+        "hoste": "Fresno Falcons"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Fayetteville Marksmen",
+        "hoste": "Pee Dee IceCats"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Roanoke Dawgs",
+        "hoste": "Huntsville Havoc"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Pensacola Ice Flyers",
+        "hoste": "Macon Mayhem"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Quad City Storm",
+        "hoste": "Athens Rock Lobsters"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Peoria Rivermen",
+        "hoste": "Evansville Thunderbolts"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Knoxville Ice Bears",
+        "hoste": "Roanoke Dawgs"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Youngstown Phantoms",
+        "hoste": "USA U18"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Green Bay Gamblers",
+        "hoste": "Muskegon Lumberjacks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Lincoln Stars",
+        "hoste": "Des Moines Buccaneers"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Omaha Lancers",
+        "hoste": "Madison Capitols"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sioux Falls Stampede",
+        "hoste": "Waterloo Black Hawks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Tri-City Storm",
+        "hoste": "Fargo Force"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Cedar Rapids",
+        "hoste": "Dubuque Fighting Saints"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Augustana Vikings",
+        "hoste": "Alaska Nanooks"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "New York Sirens Ž",
+        "hoste": "Ottawa Charge Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Minnesota Frost Ž",
+        "hoste": "Montreal Victoire Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Toronto Sceptres Ž",
+        "hoste": "San Jose Sea Lions Ž"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Belfast",
+        "hoste": "Manchester"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Dundee",
+        "hoste": "Cardiff"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Coventry",
+        "hoste": "Glasgow"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Guildford",
+        "hoste": "Nottingham"
       }
     ]
   }
