@@ -166,7 +166,7 @@
       ]
     },
     "nemecko": {
-      "aktualizovano": "2026-12-20T18:52:50.670Z",
+      "aktualizovano": "2026-12-20T21:32:33.026Z",
       "tymy": [
         {
           "team": "Kölner Haie",
@@ -175,18 +175,13 @@
         },
         {
           "team": "Löwen Frankfurt",
-          "gp": 27,
-          "pen": 89
+          "gp": 28,
+          "pen": 93
         },
         {
           "team": "ERC Ingolstadt",
           "gp": 29,
           "pen": 99
-        },
-        {
-          "team": "Grizzlys Wolfsburg",
-          "gp": 28,
-          "pen": 105
         },
         {
           "team": "Adler Mannheim",
@@ -212,6 +207,11 @@
           "team": "EHC Red Bull München",
           "gp": 28,
           "pen": 110
+        },
+        {
+          "team": "Grizzlys Wolfsburg",
+          "gp": 29,
+          "pen": 107
         },
         {
           "team": "Krefeld Pinguine",
@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-20T17:45:38.769Z",
+      "aktualizovano": "2026-12-20T21:32:40.292Z",
       "tymy": [
         {
           "team": "Montréal Canadiens",
@@ -265,7 +265,7 @@
         },
         {
           "team": "Boston Bruins",
-          "gp": 35,
+          "gp": 36,
           "pen": 142
         },
         {
@@ -315,8 +315,8 @@
         },
         {
           "team": "Philadelphia Flyers",
-          "gp": 37,
-          "pen": 120
+          "gp": 38,
+          "pen": 121
         },
         {
           "team": "Los Angeles Kings",
@@ -406,7 +406,7 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-20T19:07:20.667Z",
+      "aktualizovano": "2026-12-20T21:32:32.204Z",
       "tymy": [
         {
           "team": "FTC-Telekom",
@@ -420,8 +420,8 @@
         },
         {
           "team": "HCB Südtirol Alperia",
-          "gp": 30,
-          "pen": 119
+          "gp": 31,
+          "pen": 123
         },
         {
           "team": "EC iDM Wärmepumpen VSV",
@@ -444,19 +444,19 @@
           "pen": 121
         },
         {
+          "team": "Olimpija Ljubljana",
+          "gp": 33,
+          "pen": 117
+        },
+        {
           "team": "Moser Medical Graz99ers",
           "gp": 30,
           "pen": 123
         },
         {
-          "team": "Olimpija Ljubljana",
-          "gp": 32,
-          "pen": 116
-        },
-        {
           "team": "Steinbach Black Wings Linz",
-          "gp": 31,
-          "pen": 135
+          "gp": 32,
+          "pen": 139
         },
         {
           "team": "Pioneers Vorarlberg",
@@ -470,8 +470,8 @@
         },
         {
           "team": "HC TIWAG Innsbruck - Die Haie",
-          "gp": 30,
-          "pen": 108
+          "gp": 31,
+          "pen": 115
         },
         {
           "team": "Hydro Fehervar AV 19",
