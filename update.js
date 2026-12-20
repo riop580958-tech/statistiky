@@ -56,6 +56,8 @@ const LEAGUES = [
   { key: 'svedsko',   url: 'https://www.shl.se/game-stats/teams/penalty?state=active&ssgtUuid=qa98unlbd6&moduleType=result&count=25&provider=statnet&sortKey=Minor&invert=true' },
   { key: 'svycarsko', url: 'https://www.nationalleague.ch/team-stat/pim' },
   { key: 'rakousko',  url: 'https://www.eishockey.at/en/game-center/ice/teams', click: 'Fair Play' },
+  // Německo (DEL): oficiální web ligy, záložka Strafen. Sezónu v adrese skript přepíná sám (od září nová sezóna).
+  { key: 'nemecko',   http: { gp: ['gp'], pen: ["2'", '2\u2019', '2\u2032'] }, url: `https://www.penny-del.org/statistik/saison-${seasonSlug()}/hauptrunde/teamstats/strafen` },
   // NHL: nejdřív oficiální API (rowsFn), když selže, zkusí se tabulka na webu nhl.com v prohlížeči (sloupec Minors)
   { key: 'nhl',       rowsFn: nhlRows, url: 'https://www.nhl.com/stats/teams?report=penalties&reportType=season&seasonFrom=20262027&seasonTo=20262027&gameType=2&sort=minors&page=0&pageSize=50' },
 ];
@@ -258,6 +260,13 @@ async function acceptCookies(page) {
 function pragueDate(offsetDays) {
   const d = new Date(Date.now() + (offsetDays || 0) * 86400000);
   return d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Prague' });
+}
+
+// Název sezóny do adres, např. 2026-27 (nová sezóna začíná v září)
+function seasonSlug() {
+  const [y, m] = pragueDate(0).split('-').map(Number);
+  const start = m >= 9 ? y : y - 1;
+  return `${start}-${String((start + 1) % 100).padStart(2, '0')}`;
 }
 
 // ===== NHL: počet 2min trestů (minors) z oficiálního API, které používá i nhl.com/stats =====
