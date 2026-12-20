@@ -91,7 +91,7 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-19T21:40:27.688Z",
+      "aktualizovano": "2026-12-20T00:52:31.561Z",
       "tymy": [
         {
           "team": "HC Dukla Jihlava",
@@ -154,7 +154,7 @@
           "pen": 125
         },
         {
-          "team": "Podívejte se na našich 117 partnerů",
+          "team": "HC Slavia Praha",
           "gp": 33,
           "pen": 124
         },
@@ -166,7 +166,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-19T21:43:06.129Z",
+      "aktualizovano": "2026-12-20T00:55:08.328Z",
       "tymy": [
         {
           "team": "Florida Panthers",
@@ -195,8 +195,8 @@
         },
         {
           "team": "Utah Mammoth",
-          "gp": 37,
-          "pen": 132
+          "gp": 38,
+          "pen": 135
         },
         {
           "team": "Calgary Flames",
@@ -210,8 +210,8 @@
         },
         {
           "team": "Edmonton Oilers",
-          "gp": 37,
-          "pen": 126
+          "gp": 38,
+          "pen": 128
         },
         {
           "team": "New York Rangers",
