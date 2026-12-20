@@ -166,7 +166,7 @@
       ]
     },
     "nemecko": {
-      "aktualizovano": "2026-12-20T17:45:31.783Z",
+      "aktualizovano": "2026-12-20T18:52:50.670Z",
       "tymy": [
         {
           "team": "Kölner Haie",
@@ -184,19 +184,9 @@
           "pen": 99
         },
         {
-          "team": "Schwenninger Wild Wings",
-          "gp": 29,
-          "pen": 97
-        },
-        {
           "team": "Grizzlys Wolfsburg",
           "gp": 28,
           "pen": 105
-        },
-        {
-          "team": "Iserlohn Roosters",
-          "gp": 27,
-          "pen": 93
         },
         {
           "team": "Adler Mannheim",
@@ -204,19 +194,29 @@
           "pen": 104
         },
         {
+          "team": "Iserlohn Roosters",
+          "gp": 28,
+          "pen": 95
+        },
+        {
           "team": "Eisbären Berlin",
           "gp": 28,
           "pen": 103
         },
         {
+          "team": "Schwenninger Wild Wings",
+          "gp": 30,
+          "pen": 102
+        },
+        {
           "team": "EHC Red Bull München",
-          "gp": 27,
-          "pen": 108
+          "gp": 28,
+          "pen": 110
         },
         {
           "team": "Krefeld Pinguine",
-          "gp": 28,
-          "pen": 107
+          "gp": 29,
+          "pen": 111
         },
         {
           "team": "Augsburger Panther",
@@ -224,19 +224,19 @@
           "pen": 117
         },
         {
-          "team": "Straubing Tigers",
-          "gp": 27,
-          "pen": 106
-        },
-        {
           "team": "Pinguins Bremerhaven",
           "gp": 28,
           "pen": 97
         },
         {
-          "team": "Nürnberg Ice Tigers",
+          "team": "Straubing Tigers",
           "gp": 28,
-          "pen": 112
+          "pen": 111
+        },
+        {
+          "team": "Nürnberg Ice Tigers",
+          "gp": 29,
+          "pen": 120
         }
       ]
     },
