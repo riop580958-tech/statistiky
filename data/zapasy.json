@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-20T00:55:25.059Z",
+  "aktualizovano": "2026-12-20T12:56:10.734Z",
   "dny": {
     "2026-12-20": [
       {
@@ -680,6 +680,13 @@
         "cas": "",
         "domaci": "MMKS Podhale",
         "hoste": "Tychy"
+      },
+      {
+        "zeme": "",
+        "liga": "",
+        "cas": "",
+        "domaci": "Sanok",
+        "hoste": "Katowice"
       },
       {
         "zeme": "",

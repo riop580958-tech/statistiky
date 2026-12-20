@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-20T06:14:47.949Z",
+      "aktualizovano": "2026-12-20T12:55:51.550Z",
       "tymy": [
         {
           "team": "Montréal Canadiens",
@@ -255,8 +255,8 @@
         },
         {
           "team": "San Jose Sharks",
-          "gp": 38,
-          "pen": 145
+          "gp": 39,
+          "pen": 146
         },
         {
           "team": "Boston Bruins",
@@ -299,13 +299,13 @@
           "pen": 125
         },
         {
-          "team": "Buffalo Sabres",
-          "gp": 35,
-          "pen": 123
+          "team": "Cookie Policy",
+          "gp": 38,
+          "pen": 125
         },
         {
-          "team": "Vancouver Canucks",
-          "gp": 37,
+          "team": "Terms of Service",
+          "gp": 35,
           "pen": 123
         },
         {
