@@ -1,88 +1,6 @@
 {
-  "aktualizovano": "2026-12-21T07:14:21.856Z",
+  "aktualizovano": "2026-12-21T23:51:45.660Z",
   "dny": {
-    "2026-12-21": [
-      {
-        "zeme": "Cesko",
-        "liga": "Tipsport Extraliga",
-        "cas": "17:00",
-        "domaci": "Třinec",
-        "hoste": "Plzeň",
-        "soutez": "cesko"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "16:00",
-        "domaci": "Přerov",
-        "hoste": "Vsetín",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:30",
-        "domaci": "Chomutov",
-        "hoste": "Kolín",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:30",
-        "domaci": "Jihlava",
-        "hoste": "Pardubice B",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:30",
-        "domaci": "Zlín",
-        "hoste": "Třebíč",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "18:00",
-        "domaci": "Slavia Praha",
-        "hoste": "Havířov",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "18:00",
-        "domaci": "Tábor",
-        "hoste": "Sokolov",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "17:00",
-        "domaci": "TPS Turku",
-        "hoste": "Kärpät",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "17:30",
-        "domaci": "Sport",
-        "hoste": "Tappara",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Svycarsko",
-        "liga": "National League",
-        "cas": "",
-        "domaci": "Fribourg",
-        "hoste": "Langnau",
-        "soutez": "svycarsko"
-      }
-    ],
     "2026-12-22": [
       {
         "zeme": "Cesko",
@@ -266,6 +184,120 @@
         "cas": "",
         "domaci": "Zug",
         "hoste": "Bern",
+        "soutez": "svycarsko"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Bremerhaven",
+        "hoste": "Ingolstadt",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Iserlohn",
+        "hoste": "Eisbären Berlín",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Kolín n. R.",
+        "hoste": "Augsburg",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Krefeld",
+        "hoste": "Wolfsburg",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Mannheim",
+        "hoste": "Straubing",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Mnichov",
+        "hoste": "Schwenninger",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:30",
+        "domaci": "Norimberk",
+        "hoste": "Frankfurt",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Ambri-Piotta",
+        "hoste": "Davos",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Bern",
+        "hoste": "Fribourg",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Curych",
+        "hoste": "Biel",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Langnau",
+        "hoste": "Lugano",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Lausanne",
+        "hoste": "Ajoie",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Rapperswil-Jona",
+        "hoste": "Zug",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Servette",
+        "hoste": "Kloten",
         "soutez": "svycarsko"
       }
     ]
