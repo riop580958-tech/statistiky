@@ -406,17 +406,17 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-21T00:45:50.472Z",
+      "aktualizovano": "2026-12-22T20:52:24.779Z",
       "tymy": [
         {
           "team": "FTC-Telekom",
-          "gp": 30,
-          "pen": 106
+          "gp": 31,
+          "pen": 111
         },
         {
           "team": "Vienna Capitals",
-          "gp": 30,
-          "pen": 117
+          "gp": 31,
+          "pen": 121
         },
         {
           "team": "HCB Südtirol Alperia",
@@ -424,14 +424,14 @@
           "pen": 123
         },
         {
-          "team": "EC iDM Wärmepumpen VSV",
-          "gp": 30,
-          "pen": 122
+          "team": "Milano HC",
+          "gp": 32,
+          "pen": 123
         },
         {
-          "team": "Milano HC",
+          "team": "EC iDM Wärmepumpen VSV",
           "gp": 31,
-          "pen": 121
+          "pen": 127
         },
         {
           "team": "EC Red Bull Salzburg",
@@ -439,24 +439,24 @@
           "pen": 126
         },
         {
-          "team": "HC Falkensteiner Pustertal",
-          "gp": 31,
-          "pen": 121
-        },
-        {
           "team": "Olimpija Ljubljana",
-          "gp": 33,
-          "pen": 117
+          "gp": 34,
+          "pen": 123
         },
         {
-          "team": "Moser Medical Graz99ers",
-          "gp": 31,
+          "team": "HC Falkensteiner Pustertal",
+          "gp": 32,
           "pen": 126
         },
         {
-          "team": "Steinbach Black Wings Linz",
+          "team": "Moser Medical Graz99ers",
           "gp": 32,
-          "pen": 139
+          "pen": 130
+        },
+        {
+          "team": "Steinbach Black Wings Linz",
+          "gp": 33,
+          "pen": 142
         },
         {
           "team": "Pioneers Vorarlberg",
@@ -470,13 +470,13 @@
         },
         {
           "team": "HC TIWAG Innsbruck - Die Haie",
-          "gp": 31,
-          "pen": 115
+          "gp": 32,
+          "pen": 118
         },
         {
           "team": "Hydro Fehervar AV 19",
-          "gp": 31,
-          "pen": 122
+          "gp": 32,
+          "pen": 126
         }
       ]
     },
@@ -556,12 +556,12 @@
       ]
     },
     "svycarsko": {
-      "aktualizovano": "2026-12-21T23:51:03.727Z",
+      "aktualizovano": "2026-12-22T20:52:12.283Z",
       "tymy": [
         {
           "team": "HC Ajoie",
-          "gp": 31,
-          "pen": 103
+          "gp": 32,
+          "pen": 104
         },
         {
           "team": "Lausanne HC",
@@ -569,14 +569,14 @@
           "pen": 114
         },
         {
-          "team": "EHC Biel-Bienne",
-          "gp": 29,
-          "pen": 101
+          "team": "SCRJ Lakers",
+          "gp": 32,
+          "pen": 118
         },
         {
-          "team": "SCRJ Lakers",
-          "gp": 31,
-          "pen": 115
+          "team": "EHC Biel-Bienne",
+          "gp": 30,
+          "pen": 103
         },
         {
           "team": "Genève-Servette HC",
@@ -590,28 +590,28 @@
         },
         {
           "team": "HC Davos",
-          "gp": 30,
-          "pen": 87
+          "gp": 31,
+          "pen": 89
         },
         {
           "team": "EHC Kloten",
-          "gp": 31,
-          "pen": 101
-        },
-        {
-          "team": "SC Bern",
-          "gp": 30,
-          "pen": 107
-        },
-        {
-          "team": "HC Lugano",
-          "gp": 31,
+          "gp": 32,
           "pen": 108
         },
         {
+          "team": "SC Bern",
+          "gp": 31,
+          "pen": 111
+        },
+        {
           "team": "ZSC Lions",
-          "gp": 30,
-          "pen": 97
+          "gp": 31,
+          "pen": 102
+        },
+        {
+          "team": "HC Lugano",
+          "gp": 32,
+          "pen": 108
         },
         {
           "team": "SCL Tigers",
@@ -620,13 +620,13 @@
         },
         {
           "team": "HC Ambri-Piotta",
-          "gp": 31,
-          "pen": 98
+          "gp": 32,
+          "pen": 99
         },
         {
           "team": "EV Zug",
-          "gp": 27,
-          "pen": 86
+          "gp": 28,
+          "pen": 88
         }
       ]
     }
