@@ -406,7 +406,7 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-22T20:52:24.779Z",
+      "aktualizovano": "2026-12-23T01:20:34.834Z",
       "tymy": [
         {
           "team": "FTC-Telekom",
@@ -420,8 +420,8 @@
         },
         {
           "team": "HCB Südtirol Alperia",
-          "gp": 31,
-          "pen": 123
+          "gp": 32,
+          "pen": 125
         },
         {
           "team": "Milano HC",
@@ -460,8 +460,8 @@
         },
         {
           "team": "Pioneers Vorarlberg",
-          "gp": 32,
-          "pen": 89
+          "gp": 33,
+          "pen": 91
         },
         {
           "team": "EC-KAC",
@@ -556,7 +556,7 @@
       ]
     },
     "svycarsko": {
-      "aktualizovano": "2026-12-22T20:52:12.283Z",
+      "aktualizovano": "2026-12-23T01:20:22.243Z",
       "tymy": [
         {
           "team": "HC Ajoie",
@@ -571,7 +571,7 @@
         {
           "team": "SCRJ Lakers",
           "gp": 32,
-          "pen": 118
+          "pen": 119
         },
         {
           "team": "EHC Biel-Bienne",
@@ -589,9 +589,14 @@
           "pen": 123
         },
         {
+          "team": "Durchschnitt",
+          "gp": 31.14,
+          "pen": 105
+        },
+        {
           "team": "HC Davos",
           "gp": 31,
-          "pen": 89
+          "pen": 90
         },
         {
           "team": "EHC Kloten",
@@ -601,12 +606,12 @@
         {
           "team": "SC Bern",
           "gp": 31,
-          "pen": 111
+          "pen": 112
         },
         {
           "team": "ZSC Lions",
           "gp": 31,
-          "pen": 102
+          "pen": 103
         },
         {
           "team": "HC Lugano",
@@ -621,7 +626,7 @@
         {
           "team": "HC Ambri-Piotta",
           "gp": 32,
-          "pen": 99
+          "pen": 100
         },
         {
           "team": "EV Zug",
