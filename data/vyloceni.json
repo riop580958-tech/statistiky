@@ -166,77 +166,77 @@
       ]
     },
     "nemecko": {
-      "aktualizovano": "2026-12-20T21:32:33.026Z",
+      "aktualizovano": "2026-12-23T21:22:47.427Z",
       "tymy": [
         {
           "team": "Kölner Haie",
-          "gp": 29,
-          "pen": 88
+          "gp": 30,
+          "pen": 90
         },
         {
           "team": "Löwen Frankfurt",
-          "gp": 28,
-          "pen": 93
+          "gp": 29,
+          "pen": 96
         },
         {
           "team": "ERC Ingolstadt",
-          "gp": 29,
-          "pen": 99
-        },
-        {
-          "team": "Adler Mannheim",
-          "gp": 29,
-          "pen": 104
-        },
-        {
-          "team": "Iserlohn Roosters",
-          "gp": 28,
-          "pen": 95
-        },
-        {
-          "team": "Eisbären Berlin",
-          "gp": 28,
-          "pen": 103
-        },
-        {
-          "team": "Schwenninger Wild Wings",
           "gp": 30,
           "pen": 102
         },
         {
-          "team": "EHC Red Bull München",
-          "gp": 28,
-          "pen": 110
+          "team": "Adler Mannheim",
+          "gp": 30,
+          "pen": 106
         },
         {
-          "team": "Grizzlys Wolfsburg",
-          "gp": 29,
+          "team": "Schwenninger Wild Wings",
+          "gp": 31,
+          "pen": 104
+        },
+        {
+          "team": "Eisbären Berlin",
+          "gp": 28,
           "pen": 107
         },
         {
-          "team": "Krefeld Pinguine",
+          "team": "EHC Red Bull München",
           "gp": 29,
-          "pen": 111
+          "pen": 112
+        },
+        {
+          "team": "Iserlohn Roosters",
+          "gp": 28,
+          "pen": 102
+        },
+        {
+          "team": "Grizzlys Wolfsburg",
+          "gp": 30,
+          "pen": 109
+        },
+        {
+          "team": "Krefeld Pinguine",
+          "gp": 30,
+          "pen": 113
         },
         {
           "team": "Augsburger Panther",
-          "gp": 28,
-          "pen": 117
+          "gp": 29,
+          "pen": 119
         },
         {
           "team": "Pinguins Bremerhaven",
-          "gp": 28,
-          "pen": 97
+          "gp": 29,
+          "pen": 101
         },
         {
           "team": "Straubing Tigers",
-          "gp": 28,
-          "pen": 111
+          "gp": 29,
+          "pen": 117
         },
         {
           "team": "Nürnberg Ice Tigers",
-          "gp": 29,
-          "pen": 120
+          "gp": 30,
+          "pen": 123
         }
       ]
     },
@@ -556,82 +556,77 @@
       ]
     },
     "svycarsko": {
-      "aktualizovano": "2026-12-23T01:20:22.243Z",
+      "aktualizovano": "2026-12-23T21:22:33.190Z",
       "tymy": [
         {
-          "team": "HC Ajoie",
-          "gp": 32,
-          "pen": 104
-        },
-        {
           "team": "Lausanne HC",
-          "gp": 31,
-          "pen": 114
+          "gp": 32,
+          "pen": 118
         },
         {
-          "team": "SCRJ Lakers",
-          "gp": 32,
-          "pen": 119
+          "team": "HC Ajoie",
+          "gp": 33,
+          "pen": 106
         },
         {
           "team": "EHC Biel-Bienne",
-          "gp": 30,
-          "pen": 103
+          "gp": 31,
+          "pen": 107
+        },
+        {
+          "team": "SCRJ Lakers",
+          "gp": 33,
+          "pen": 121
         },
         {
           "team": "Genève-Servette HC",
-          "gp": 31,
-          "pen": 105
+          "gp": 32,
+          "pen": 106
         },
         {
           "team": "Fribourg-Gottéron",
-          "gp": 30,
-          "pen": 123
-        },
-        {
-          "team": "Durchschnitt",
-          "gp": 31.14,
-          "pen": 105
+          "gp": 31,
+          "pen": 126
         },
         {
           "team": "HC Davos",
-          "gp": 31,
-          "pen": 90
-        },
-        {
-          "team": "EHC Kloten",
           "gp": 32,
-          "pen": 108
-        },
-        {
-          "team": "SC Bern",
-          "gp": 31,
-          "pen": 112
+          "pen": 97
         },
         {
           "team": "ZSC Lions",
-          "gp": 31,
-          "pen": 103
-        },
-        {
-          "team": "HC Lugano",
           "gp": 32,
           "pen": 108
         },
         {
-          "team": "SCL Tigers",
+          "team": "EHC Kloten",
           "gp": 33,
-          "pen": 93
+          "pen": 109
         },
         {
-          "team": "HC Ambri-Piotta",
+          "team": "SC Bern",
           "gp": 32,
-          "pen": 100
+          "pen": 113
+        },
+        {
+          "team": "HC Lugano",
+          "gp": 33,
+          "pen": 112
+        },
+        {
+          "team": "SCL Tigers",
+          "gp": 34,
+          "pen": 95
         },
         {
           "team": "EV Zug",
-          "gp": 28,
-          "pen": 88
+          "gp": 29,
+          "pen": 91
+        },
+        {
+          "team": "HC Ambri-Piotta",
+          "gp": 33,
+          "pen": 101
         }
       ]
     }
