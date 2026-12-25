@@ -1,8 +1,273 @@
 {
-  "aktualizovano": "2026-12-24T08:48:04.140Z",
+  "aktualizovano": "2026-12-25T01:49:00.708Z",
   "dny": {
-    "2026-12-24": [],
-    "2026-12-25": []
+    "2026-12-25": [],
+    "2026-12-26": [
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Karlovy Vary",
+        "hoste": "České Budějovice",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Kladno",
+        "hoste": "Plzeň",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Litvínov",
+        "hoste": "Sparta Praha",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Mladá Boleslav",
+        "hoste": "Pardubice",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Mountfield HK",
+        "hoste": "Liberec",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "17:00",
+        "domaci": "Olomouc",
+        "hoste": "Kometa Brno",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "17:00",
+        "domaci": "Třinec",
+        "hoste": "Vítkovice",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Jokerit",
+        "hoste": "Hämeenlinna",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Jukurit",
+        "hoste": "SaiPa",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "KalPa",
+        "hoste": "IFK Helsinki",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Kärpät",
+        "hoste": "JYP",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Kiekko-Espoo",
+        "hoste": "Pelicans",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Sport",
+        "hoste": "Lukko",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Tappara",
+        "hoste": "KooKoo",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "TPS Turku",
+        "hoste": "Ässät",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:00",
+        "domaci": "Košice",
+        "hoste": "Michalovce",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:00",
+        "domaci": "Nitra",
+        "hoste": "Zvolen",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:00",
+        "domaci": "Poprad",
+        "hoste": "Lip. Mikuláš",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:00",
+        "domaci": "Slovan Bratislava",
+        "hoste": "Trenčín",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "17:00",
+        "domaci": "Žilina",
+        "hoste": "B. Bystrica",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "19:00",
+        "domaci": "Prešov",
+        "hoste": "Spišská N. Ves",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Brynäs",
+        "hoste": "Timra",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Malmö",
+        "hoste": "Linköping",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Skellefteå",
+        "hoste": "Luleå",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Färjestad",
+        "hoste": "IF Bjorkloven",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "HV 71",
+        "hoste": "Rögle",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Örebro",
+        "hoste": "Växjö",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Vídeň",
+        "hoste": "Ferencváros",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "HK Olimpija",
+        "hoste": "Salzburg",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Linec",
+        "hoste": "Fehervar AV19",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Valpusteria",
+        "hoste": "Villach",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Vorarlberg",
+        "hoste": "Milano",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Bolzano",
+        "hoste": "Innsbruck",
+        "soutez": "rakousko"
+      }
+    ]
   },
   "nhl_us": {
     "2026-12-24": [],
