@@ -1,7 +1,6 @@
 {
-  "aktualizovano": "2026-12-25T09:01:20.746Z",
+  "aktualizovano": "2026-12-26T01:48:08.653Z",
   "dny": {
-    "2026-12-25": [],
     "2026-12-26": [
       {
         "zeme": "Cesko",
@@ -265,6 +264,112 @@
         "cas": "",
         "domaci": "Bolzano",
         "hoste": "Innsbruck",
+        "soutez": "rakousko"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "15:00",
+        "domaci": "Havířov",
+        "hoste": "Zlín",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "15:00",
+        "domaci": "Třebíč",
+        "hoste": "Pardubice B",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "16:00",
+        "domaci": "Kolín",
+        "hoste": "Slavia Praha",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "16:00",
+        "domaci": "Sokolov",
+        "hoste": "Chomutov",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Litoměřice",
+        "hoste": "Jihlava",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Vsetín",
+        "hoste": "Frýdek-Místek",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "14:00",
+        "domaci": "Augsburg",
+        "hoste": "Norimberk",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "14:00",
+        "domaci": "Wolfsburg",
+        "hoste": "Eisbären Berlín",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "16:30",
+        "domaci": "Bremerhaven",
+        "hoste": "Iserlohn",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "16:30",
+        "domaci": "Ingolstadt",
+        "hoste": "Mnichov",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "16:30",
+        "domaci": "Straubing",
+        "hoste": "Krefeld",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:00",
+        "domaci": "Frankfurt",
+        "hoste": "Kolín n. R.",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Graz",
+        "hoste": "Klagenfurt",
         "soutez": "rakousko"
       }
     ]
