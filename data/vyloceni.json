@@ -406,7 +406,7 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-26T19:44:22.103Z",
+      "aktualizovano": "2026-12-26T23:40:20.141Z",
       "tymy": [
         {
           "team": "Vienna Capitals",
@@ -420,8 +420,8 @@
         },
         {
           "team": "HCB Südtirol Alperia",
-          "gp": 32,
-          "pen": 125
+          "gp": 33,
+          "pen": 127
         },
         {
           "team": "Milano HC",
@@ -435,13 +435,13 @@
         },
         {
           "team": "EC Red Bull Salzburg",
-          "gp": 32,
-          "pen": 126
+          "gp": 33,
+          "pen": 132
         },
         {
           "team": "Olimpija Ljubljana",
-          "gp": 34,
-          "pen": 123
+          "gp": 35,
+          "pen": 128
         },
         {
           "team": "HC Falkensteiner Pustertal",
@@ -470,8 +470,8 @@
         },
         {
           "team": "HC TIWAG Innsbruck - Die Haie",
-          "gp": 32,
-          "pen": 118
+          "gp": 33,
+          "pen": 120
         },
         {
           "team": "Hydro Fehervar AV 19",
