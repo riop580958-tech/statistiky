@@ -1,62 +1,62 @@
 {
   "ligy": {
     "finsko": {
-      "aktualizovano": "2026-12-21T23:48:36.932Z",
+      "aktualizovano": "2026-12-26T19:41:41.526Z",
       "tymy": [
         {
-          "team": "K-Espoo",
+          "team": "KalPa",
           "gp": 35,
-          "pen": 116
+          "pen": 117
+        },
+        {
+          "team": "K-Espoo",
+          "gp": 36,
+          "pen": 117
         },
         {
           "team": "SaiPa",
-          "gp": 31,
-          "pen": 115
+          "gp": 32,
+          "pen": 117
         },
         {
           "team": "Jokerit",
-          "gp": 34,
-          "pen": 113
+          "gp": 35,
+          "pen": 114
         },
         {
-          "team": "KalPa",
+          "team": "HIFK",
           "gp": 34,
           "pen": 113
         },
         {
           "team": "Ässät",
-          "gp": 35,
-          "pen": 111
-        },
-        {
-          "team": "HIFK",
-          "gp": 33,
-          "pen": 109
+          "gp": 36,
+          "pen": 113
         },
         {
           "team": "Kärpät",
-          "gp": 35,
-          "pen": 107
+          "gp": 36,
+          "pen": 112
         },
         {
           "team": "KooKoo",
+          "gp": 35,
+          "pen": 108
+        },
+        {
+          "team": "JYP",
+          "gp": 33,
+          "pen": 106
+        },
+        {
+          "team": "Sport",
           "gp": 34,
           "pen": 104
         },
         {
-          "team": "JYP",
-          "gp": 32,
-          "pen": 103
-        },
-        {
-          "team": "Sport",
-          "gp": 33,
-          "pen": 99
-        },
-        {
           "team": "Tappara",
-          "gp": 33,
-          "pen": 99
+          "gp": 34,
+          "pen": 100
         },
         {
           "team": "Ilves",
@@ -65,28 +65,28 @@
         },
         {
           "team": "TPS",
-          "gp": 34,
-          "pen": 92
+          "gp": 35,
+          "pen": 95
         },
         {
           "team": "HPK",
-          "gp": 34,
-          "pen": 90
+          "gp": 35,
+          "pen": 93
         },
         {
           "team": "Pelicans",
-          "gp": 33,
-          "pen": 89
+          "gp": 34,
+          "pen": 93
         },
         {
           "team": "Lukko",
-          "gp": 34,
-          "pen": 82
+          "gp": 35,
+          "pen": 85
         },
         {
           "team": "Jukurit",
-          "gp": 35,
-          "pen": 78
+          "gp": 36,
+          "pen": 80
         }
       ]
     },
@@ -406,17 +406,17 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-23T01:20:34.834Z",
+      "aktualizovano": "2026-12-26T19:44:22.103Z",
       "tymy": [
         {
-          "team": "FTC-Telekom",
-          "gp": 31,
-          "pen": 111
+          "team": "Vienna Capitals",
+          "gp": 32,
+          "pen": 122
         },
         {
-          "team": "Vienna Capitals",
-          "gp": 31,
-          "pen": 121
+          "team": "FTC-Telekom",
+          "gp": 32,
+          "pen": 114
         },
         {
           "team": "HCB Südtirol Alperia",
@@ -425,13 +425,13 @@
         },
         {
           "team": "Milano HC",
-          "gp": 32,
-          "pen": 123
+          "gp": 33,
+          "pen": 127
         },
         {
           "team": "EC iDM Wärmepumpen VSV",
-          "gp": 31,
-          "pen": 127
+          "gp": 32,
+          "pen": 129
         },
         {
           "team": "EC Red Bull Salzburg",
@@ -445,8 +445,8 @@
         },
         {
           "team": "HC Falkensteiner Pustertal",
-          "gp": 32,
-          "pen": 126
+          "gp": 33,
+          "pen": 128
         },
         {
           "team": "Moser Medical Graz99ers",
@@ -455,13 +455,13 @@
         },
         {
           "team": "Steinbach Black Wings Linz",
-          "gp": 33,
-          "pen": 142
+          "gp": 34,
+          "pen": 144
         },
         {
           "team": "Pioneers Vorarlberg",
-          "gp": 33,
-          "pen": 91
+          "gp": 34,
+          "pen": 93
         },
         {
           "team": "EC-KAC",
@@ -475,18 +475,18 @@
         },
         {
           "team": "Hydro Fehervar AV 19",
-          "gp": 32,
-          "pen": 126
+          "gp": 33,
+          "pen": 129
         }
       ]
     },
     "svedsko": {
-      "aktualizovano": "2026-12-19T21:42:37.731Z",
+      "aktualizovano": "2026-12-26T19:44:00.839Z",
       "tymy": [
         {
           "team": "Färjestad BK",
-          "gp": 24,
-          "pen": 108
+          "gp": 25,
+          "pen": 110
         },
         {
           "team": "Djurgårdens IF",
@@ -500,58 +500,58 @@
         },
         {
           "team": "Skellefteå AIK",
-          "gp": 24,
-          "pen": 88
+          "gp": 25,
+          "pen": 90
         },
         {
           "team": "Rögle BK",
+          "gp": 26,
+          "pen": 90
+        },
+        {
+          "team": "Luleå Hockey",
           "gp": 25,
           "pen": 87
         },
         {
-          "team": "Luleå Hockey",
-          "gp": 24,
-          "pen": 82
-        },
-        {
           "team": "Malmö Redhawks",
-          "gp": 24,
-          "pen": 82
-        },
-        {
-          "team": "HV71",
-          "gp": 24,
-          "pen": 77
+          "gp": 25,
+          "pen": 86
         },
         {
           "team": "Björklöven",
-          "gp": 24,
-          "pen": 76
+          "gp": 25,
+          "pen": 80
         },
         {
-          "team": "Örebro Hockey",
+          "team": "HV71",
           "gp": 25,
-          "pen": 76
+          "pen": 80
         },
         {
           "team": "Linköping HC",
-          "gp": 24,
-          "pen": 75
+          "gp": 25,
+          "pen": 77
+        },
+        {
+          "team": "Örebro Hockey",
+          "gp": 26,
+          "pen": 77
         },
         {
           "team": "Brynäs IF",
-          "gp": 24,
-          "pen": 70
+          "gp": 25,
+          "pen": 73
         },
         {
           "team": "Timrå IK",
-          "gp": 24,
-          "pen": 69
+          "gp": 25,
+          "pen": 71
         },
         {
           "team": "Växjö Lakers",
-          "gp": 24,
-          "pen": 61
+          "gp": 25,
+          "pen": 66
         }
       ]
     },
