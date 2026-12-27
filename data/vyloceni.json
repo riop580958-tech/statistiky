@@ -91,7 +91,7 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-27T02:52:43.809Z",
+      "aktualizovano": "2026-12-27T16:58:26.145Z",
       "tymy": [
         {
           "team": "VHK ROBE Vsetín",
@@ -110,7 +110,7 @@
         },
         {
           "team": "HC Dynamo Pardubice B",
-          "gp": 34,
+          "gp": 35,
           "pen": 139
         },
         {
@@ -135,12 +135,12 @@
         },
         {
           "team": "RI OKNA Berani Zlín",
-          "gp": 34,
+          "gp": 35,
           "pen": 133
         },
         {
           "team": "AZ Havířov",
-          "gp": 34,
+          "gp": 35,
           "pen": 132
         },
         {
@@ -150,7 +150,7 @@
         },
         {
           "team": "Horácká Slavia Třebíč",
-          "gp": 34,
+          "gp": 35,
           "pen": 130
         },
         {
@@ -166,7 +166,7 @@
       ]
     },
     "nemecko": {
-      "aktualizovano": "2026-12-24T01:54:29.278Z",
+      "aktualizovano": "2026-12-27T17:00:58.538Z",
       "tymy": [
         {
           "team": "Kölner Haie",
@@ -194,11 +194,6 @@
           "pen": 104
         },
         {
-          "team": "Eisbären Berlin",
-          "gp": 29,
-          "pen": 107
-        },
-        {
           "team": "EHC Red Bull München",
           "gp": 29,
           "pen": 112
@@ -209,9 +204,9 @@
           "pen": 102
         },
         {
-          "team": "Grizzlys Wolfsburg",
+          "team": "Eisbären Berlin",
           "gp": 30,
-          "pen": 109
+          "pen": 113
         },
         {
           "team": "Krefeld Pinguine",
@@ -219,9 +214,14 @@
           "pen": 113
         },
         {
+          "team": "Grizzlys Wolfsburg",
+          "gp": 31,
+          "pen": 114
+        },
+        {
           "team": "Augsburger Panther",
-          "gp": 29,
-          "pen": 119
+          "gp": 30,
+          "pen": 121
         },
         {
           "team": "Pinguins Bremerhaven",
@@ -235,8 +235,8 @@
         },
         {
           "team": "Nürnberg Ice Tigers",
-          "gp": 30,
-          "pen": 123
+          "gp": 31,
+          "pen": 127
         }
       ]
     },
