@@ -91,7 +91,7 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-22T06:37:14.702Z",
+      "aktualizovano": "2026-12-27T02:52:43.809Z",
       "tymy": [
         {
           "team": "VHK ROBE Vsetín",
@@ -154,7 +154,7 @@
           "pen": 130
         },
         {
-          "team": "HC Slavia Praha",
+          "team": "Podívejte se na našich 117 partnerů",
           "gp": 34,
           "pen": 128
         },
@@ -241,12 +241,12 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-25T16:33:10.445Z",
+      "aktualizovano": "2026-12-27T02:55:21.518Z",
       "tymy": [
         {
           "team": "Florida Panthers",
-          "gp": 37,
-          "pen": 155
+          "gp": 38,
+          "pen": 163
         },
         {
           "team": "Montréal Canadiens",
@@ -309,6 +309,11 @@
           "pen": 129
         },
         {
+          "team": "Tampa Bay Lightning",
+          "gp": 38,
+          "pen": 126
+        },
+        {
           "team": "Dallas Stars",
           "gp": 36,
           "pen": 123
@@ -327,11 +332,6 @@
           "team": "Los Angeles Kings",
           "gp": 35,
           "pen": 122
-        },
-        {
-          "team": "Tampa Bay Lightning",
-          "gp": 37,
-          "pen": 117
         },
         {
           "team": "Minnesota Wild",
