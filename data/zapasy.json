@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-28T01:44:04.195Z",
+  "aktualizovano": "2026-12-28T09:46:08.870Z",
   "dny": {
     "2026-12-28": [
       {
@@ -375,50 +375,6 @@
     ]
   },
   "nhl_us": {
-    "2026-12-27": [
-      {
-        "domaci": "Chicago Blackhawks",
-        "hoste": "Philadelphia Flyers",
-        "cas_cz": "21:00",
-        "cas_et": "15:00"
-      },
-      {
-        "domaci": "St. Louis Blues",
-        "hoste": "New York Rangers",
-        "cas_cz": "23:00",
-        "cas_et": "17:00"
-      },
-      {
-        "domaci": "Columbus Blue Jackets",
-        "hoste": "Edmonton Oilers",
-        "cas_cz": "00:00",
-        "cas_et": "18:00"
-      },
-      {
-        "domaci": "Montréal Canadiens",
-        "hoste": "Dallas Stars",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "New Jersey Devils",
-        "hoste": "Boston Bruins",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "New York Islanders",
-        "hoste": "Ottawa Senators",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Anaheim Ducks",
-        "hoste": "Colorado Avalanche",
-        "cas_cz": "02:00",
-        "cas_et": "20:00"
-      }
-    ],
     "2026-12-28": [
       {
         "domaci": "Minnesota Wild",
@@ -461,6 +417,74 @@
         "hoste": "Los Angeles Kings",
         "cas_cz": "03:30",
         "cas_et": "21:30"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "domaci": "Montréal Canadiens",
+        "hoste": "Columbus Blue Jackets",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Ottawa Senators",
+        "hoste": "Dallas Stars",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Tampa Bay Lightning",
+        "hoste": "Nashville Predators",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "New York Rangers",
+        "hoste": "Detroit Red Wings",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Pittsburgh Penguins",
+        "hoste": "Carolina Hurricanes",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Chicago Blackhawks",
+        "hoste": "Vegas Golden Knights",
+        "cas_cz": "02:00",
+        "cas_et": "20:00"
+      },
+      {
+        "domaci": "Calgary Flames",
+        "hoste": "San Jose Sharks",
+        "cas_cz": "02:00",
+        "cas_et": "20:00"
+      },
+      {
+        "domaci": "Colorado Avalanche",
+        "hoste": "St. Louis Blues",
+        "cas_cz": "03:00",
+        "cas_et": "21:00"
+      },
+      {
+        "domaci": "Utah Mammoth",
+        "hoste": "New Jersey Devils",
+        "cas_cz": "03:00",
+        "cas_et": "21:00"
+      },
+      {
+        "domaci": "Seattle Kraken",
+        "hoste": "Philadelphia Flyers",
+        "cas_cz": "03:40",
+        "cas_et": "21:40"
+      },
+      {
+        "domaci": "Anaheim Ducks",
+        "hoste": "Toronto Maple Leafs",
+        "cas_cz": "04:00",
+        "cas_et": "22:00"
       }
     ]
   }

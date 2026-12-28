@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-28T01:43:45.557Z",
+      "aktualizovano": "2026-12-28T09:45:48.519Z",
       "tymy": [
         {
           "team": "Florida Panthers",
@@ -250,8 +250,8 @@
         },
         {
           "team": "Montréal Canadiens",
-          "gp": 39,
-          "pen": 152
+          "gp": 40,
+          "pen": 153
         },
         {
           "team": "San Jose Sharks",
@@ -260,13 +260,13 @@
         },
         {
           "team": "Boston Bruins",
-          "gp": 38,
-          "pen": 146
+          "gp": 39,
+          "pen": 151
         },
         {
           "team": "Ottawa Senators",
-          "gp": 38,
-          "pen": 143
+          "gp": 39,
+          "pen": 147
         },
         {
           "team": "Utah Mammoth",
@@ -275,7 +275,12 @@
         },
         {
           "team": "Anaheim Ducks",
-          "gp": 39,
+          "gp": 40,
+          "pen": 139
+        },
+        {
+          "team": "Edmonton Oilers",
+          "gp": 40,
           "pen": 136
         },
         {
@@ -285,11 +290,6 @@
         },
         {
           "team": "New York Rangers",
-          "gp": 39,
-          "pen": 133
-        },
-        {
-          "team": "Edmonton Oilers",
           "gp": 39,
           "pen": 133
         },
@@ -307,6 +307,11 @@
           "team": "Toronto Maple Leafs",
           "gp": 40,
           "pen": 131
+        },
+        {
+          "team": "Dallas Stars",
+          "gp": 37,
+          "pen": 127
         },
         {
           "team": "Philadelphia Flyers",
@@ -329,11 +334,6 @@
           "pen": 124
         },
         {
-          "team": "Dallas Stars",
-          "gp": 36,
-          "pen": 123
-        },
-        {
           "team": "Detroit Red Wings",
           "gp": 38,
           "pen": 117
@@ -347,6 +347,11 @@
           "team": "Winnipeg Jets",
           "gp": 40,
           "pen": 117
+        },
+        {
+          "team": "New York Islanders",
+          "gp": 39,
+          "pen": 116
         },
         {
           "team": "Carolina Hurricanes",
@@ -364,11 +369,6 @@
           "pen": 114
         },
         {
-          "team": "New York Islanders",
-          "gp": 38,
-          "pen": 113
-        },
-        {
           "team": "St. Louis Blues",
           "gp": 40,
           "pen": 113
@@ -379,29 +379,29 @@
           "pen": 112
         },
         {
+          "team": "Colorado Avalanche",
+          "gp": 37,
+          "pen": 110
+        },
+        {
           "team": "Seattle Kraken",
           "gp": 36,
           "pen": 110
         },
         {
-          "team": "Colorado Avalanche",
-          "gp": 36,
-          "pen": 107
+          "team": "New Jersey Devils",
+          "gp": 40,
+          "pen": 101
+        },
+        {
+          "team": "Columbus Blue Jackets",
+          "gp": 38,
+          "pen": 101
         },
         {
           "team": "Nashville Predators",
           "gp": 38,
           "pen": 100
-        },
-        {
-          "team": "New Jersey Devils",
-          "gp": 39,
-          "pen": 98
-        },
-        {
-          "team": "Columbus Blue Jackets",
-          "gp": 37,
-          "pen": 97
         }
       ]
     },
