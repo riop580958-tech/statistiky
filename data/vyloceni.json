@@ -91,7 +91,7 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-28T01:41:07.026Z",
+      "aktualizovano": "2026-12-29T03:39:36.392Z",
       "tymy": [
         {
           "team": "HC Dukla Jihlava",
@@ -154,7 +154,7 @@
           "pen": 132
         },
         {
-          "team": "HC Slavia Praha",
+          "team": "Podívejte se na našich 117 partnerů",
           "gp": 35,
           "pen": 130
         },
@@ -241,22 +241,22 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-28T09:45:48.519Z",
+      "aktualizovano": "2026-12-29T03:42:14.628Z",
       "tymy": [
         {
           "team": "Florida Panthers",
-          "gp": 38,
-          "pen": 163
+          "gp": 39,
+          "pen": 166
+        },
+        {
+          "team": "San Jose Sharks",
+          "gp": 42,
+          "pen": 157
         },
         {
           "team": "Montréal Canadiens",
           "gp": 40,
           "pen": 153
-        },
-        {
-          "team": "San Jose Sharks",
-          "gp": 41,
-          "pen": 152
         },
         {
           "team": "Boston Bruins",
@@ -269,6 +269,11 @@
           "pen": 147
         },
         {
+          "team": "Edmonton Oilers",
+          "gp": 41,
+          "pen": 141
+        },
+        {
           "team": "Utah Mammoth",
           "gp": 40,
           "pen": 140
@@ -279,14 +284,14 @@
           "pen": 139
         },
         {
-          "team": "Edmonton Oilers",
-          "gp": 40,
-          "pen": 136
-        },
-        {
           "team": "Calgary Flames",
           "gp": 39,
           "pen": 135
+        },
+        {
+          "team": "Buffalo Sabres",
+          "gp": 39,
+          "pen": 134
         },
         {
           "team": "New York Rangers",
@@ -299,14 +304,14 @@
           "pen": 132
         },
         {
-          "team": "Buffalo Sabres",
-          "gp": 38,
-          "pen": 131
-        },
-        {
           "team": "Toronto Maple Leafs",
           "gp": 40,
           "pen": 131
+        },
+        {
+          "team": "Tampa Bay Lightning",
+          "gp": 39,
+          "pen": 130
         },
         {
           "team": "Dallas Stars",
@@ -316,11 +321,6 @@
         {
           "team": "Philadelphia Flyers",
           "gp": 40,
-          "pen": 126
-        },
-        {
-          "team": "Tampa Bay Lightning",
-          "gp": 38,
           "pen": 126
         },
         {
@@ -335,17 +335,27 @@
         },
         {
           "team": "Detroit Red Wings",
-          "gp": 38,
-          "pen": 117
-        },
-        {
-          "team": "Minnesota Wild",
-          "gp": 40,
-          "pen": 117
+          "gp": 39,
+          "pen": 121
         },
         {
           "team": "Winnipeg Jets",
-          "gp": 40,
+          "gp": 41,
+          "pen": 120
+        },
+        {
+          "team": "Minnesota Wild",
+          "gp": 41,
+          "pen": 119
+        },
+        {
+          "team": "Washington Capitals",
+          "gp": 36,
+          "pen": 118
+        },
+        {
+          "team": "Carolina Hurricanes",
+          "gp": 38,
           "pen": 117
         },
         {
@@ -354,19 +364,9 @@
           "pen": 116
         },
         {
-          "team": "Carolina Hurricanes",
-          "gp": 37,
-          "pen": 115
-        },
-        {
-          "team": "Washington Capitals",
-          "gp": 35,
-          "pen": 114
-        },
-        {
           "team": "Vegas Golden Knights",
-          "gp": 39,
-          "pen": 114
+          "gp": 40,
+          "pen": 116
         },
         {
           "team": "St. Louis Blues",
@@ -389,6 +389,11 @@
           "pen": 110
         },
         {
+          "team": "Nashville Predators",
+          "gp": 39,
+          "pen": 103
+        },
+        {
           "team": "New Jersey Devils",
           "gp": 40,
           "pen": 101
@@ -397,16 +402,11 @@
           "team": "Columbus Blue Jackets",
           "gp": 38,
           "pen": 101
-        },
-        {
-          "team": "Nashville Predators",
-          "gp": 38,
-          "pen": 100
         }
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-28T20:49:55.428Z",
+      "aktualizovano": "2026-12-29T03:42:06.749Z",
       "tymy": [
         {
           "team": "FTC-Telekom",
@@ -420,18 +420,18 @@
         },
         {
           "team": "HCB Südtirol Alperia",
-          "gp": 33,
-          "pen": 127
+          "gp": 34,
+          "pen": 128
         },
         {
           "team": "Milano HC",
-          "gp": 33,
-          "pen": 127
+          "gp": 34,
+          "pen": 128
         },
         {
           "team": "EC Red Bull Salzburg",
-          "gp": 33,
-          "pen": 132
+          "gp": 34,
+          "pen": 135
         },
         {
           "team": "EC iDM Wärmepumpen VSV",
@@ -445,8 +445,8 @@
         },
         {
           "team": "HC Falkensteiner Pustertal",
-          "gp": 33,
-          "pen": 128
+          "gp": 34,
+          "pen": 130
         },
         {
           "team": "EC-KAC",
@@ -481,7 +481,7 @@
       ]
     },
     "svedsko": {
-      "aktualizovano": "2026-12-28T20:49:33.373Z",
+      "aktualizovano": "2026-12-29T03:41:46.691Z",
       "tymy": [
         {
           "team": "Färjestad BK",
@@ -540,8 +540,8 @@
         },
         {
           "team": "Brynäs IF",
-          "gp": 25,
-          "pen": 73
+          "gp": 26,
+          "pen": 76
         },
         {
           "team": "Timrå IK",
@@ -550,8 +550,8 @@
         },
         {
           "team": "Växjö Lakers",
-          "gp": 25,
-          "pen": 66
+          "gp": 26,
+          "pen": 68
         }
       ]
     },
