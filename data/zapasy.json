@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-29T03:42:34.662Z",
+  "aktualizovano": "2026-12-29T12:26:07.892Z",
   "dny": {
     "2026-12-29": [
       {
@@ -391,50 +391,6 @@
     ]
   },
   "nhl_us": {
-    "2026-12-28": [
-      {
-        "domaci": "Minnesota Wild",
-        "hoste": "Vegas Golden Knights",
-        "cas_cz": "20:00",
-        "cas_et": "14:00"
-      },
-      {
-        "domaci": "Buffalo Sabres",
-        "hoste": "Detroit Red Wings",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Florida Panthers",
-        "hoste": "Nashville Predators",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Washington Capitals",
-        "hoste": "Edmonton Oilers",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Carolina Hurricanes",
-        "hoste": "Tampa Bay Lightning",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Winnipeg Jets",
-        "hoste": "San Jose Sharks",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Vancouver Canucks",
-        "hoste": "Los Angeles Kings",
-        "cas_cz": "03:30",
-        "cas_et": "21:30"
-      }
-    ],
     "2026-12-29": [
       {
         "domaci": "Montréal Canadiens",
@@ -498,6 +454,38 @@
       },
       {
         "domaci": "Anaheim Ducks",
+        "hoste": "Toronto Maple Leafs",
+        "cas_cz": "04:00",
+        "cas_et": "22:00"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "domaci": "New York Islanders",
+        "hoste": "Washington Capitals",
+        "cas_cz": "22:00",
+        "cas_et": "16:00"
+      },
+      {
+        "domaci": "Florida Panthers",
+        "hoste": "Buffalo Sabres",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Boston Bruins",
+        "hoste": "Edmonton Oilers",
+        "cas_cz": "01:30",
+        "cas_et": "19:30"
+      },
+      {
+        "domaci": "Vancouver Canucks",
+        "hoste": "Seattle Kraken",
+        "cas_cz": "03:30",
+        "cas_et": "21:30"
+      },
+      {
+        "domaci": "Los Angeles Kings",
         "hoste": "Toronto Maple Leafs",
         "cas_cz": "04:00",
         "cas_et": "22:00"

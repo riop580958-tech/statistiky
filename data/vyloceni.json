@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2026-12-29T03:42:14.628Z",
+      "aktualizovano": "2026-12-29T12:25:50.071Z",
       "tymy": [
         {
           "team": "Florida Panthers",
@@ -294,14 +294,14 @@
           "pen": 134
         },
         {
+          "team": "Vancouver Canucks",
+          "gp": 41,
+          "pen": 134
+        },
+        {
           "team": "New York Rangers",
           "gp": 39,
           "pen": 133
-        },
-        {
-          "team": "Vancouver Canucks",
-          "gp": 40,
-          "pen": 132
         },
         {
           "team": "Toronto Maple Leafs",
@@ -319,6 +319,11 @@
           "pen": 127
         },
         {
+          "team": "Los Angeles Kings",
+          "gp": 37,
+          "pen": 127
+        },
+        {
           "team": "Philadelphia Flyers",
           "gp": 40,
           "pen": 126
@@ -327,11 +332,6 @@
           "team": "Chicago Blackhawks",
           "gp": 37,
           "pen": 126
-        },
-        {
-          "team": "Los Angeles Kings",
-          "gp": 36,
-          "pen": 124
         },
         {
           "team": "Detroit Red Wings",
