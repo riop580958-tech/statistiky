@@ -1,17 +1,17 @@
 {
   "ligy": {
     "finsko": {
-      "aktualizovano": "2026-12-28T20:47:14.996Z",
+      "aktualizovano": "2026-12-29T20:27:27.691Z",
       "tymy": [
         {
           "team": "K-Espoo",
-          "gp": 37,
-          "pen": 123
+          "gp": 38,
+          "pen": 127
         },
         {
           "team": "KalPa",
-          "gp": 36,
-          "pen": 120
+          "gp": 37,
+          "pen": 121
         },
         {
           "team": "SaiPa",
@@ -24,19 +24,19 @@
           "pen": 118
         },
         {
-          "team": "Kärpät",
-          "gp": 37,
-          "pen": 115
-        },
-        {
           "team": "Jokerit",
-          "gp": 35,
-          "pen": 114
+          "gp": 36,
+          "pen": 116
         },
         {
           "team": "Ässät",
-          "gp": 36,
-          "pen": 113
+          "gp": 37,
+          "pen": 116
+        },
+        {
+          "team": "Kärpät",
+          "gp": 37,
+          "pen": 115
         },
         {
           "team": "KooKoo",
@@ -59,24 +59,24 @@
           "pen": 103
         },
         {
-          "team": "Ilves",
-          "gp": 35,
-          "pen": 97
-        },
-        {
           "team": "Pelicans",
-          "gp": 35,
-          "pen": 97
+          "gp": 36,
+          "pen": 100
         },
         {
           "team": "TPS",
-          "gp": 35,
-          "pen": 95
+          "gp": 36,
+          "pen": 100
         },
         {
           "team": "HPK",
+          "gp": 36,
+          "pen": 98
+        },
+        {
+          "team": "Ilves",
           "gp": 35,
-          "pen": 93
+          "pen": 97
         },
         {
           "team": "Lukko",
@@ -85,82 +85,82 @@
         },
         {
           "team": "Jukurit",
-          "gp": 36,
-          "pen": 80
+          "gp": 37,
+          "pen": 83
         }
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-29T03:39:36.392Z",
+      "aktualizovano": "2026-12-29T20:27:43.847Z",
       "tymy": [
         {
           "team": "HC Dukla Jihlava",
-          "gp": 35,
+          "gp": 36,
           "pen": 170
         },
         {
           "team": "VHK ROBE Vsetín",
-          "gp": 35,
+          "gp": 36,
           "pen": 168
         },
         {
           "team": "SC Retia Kolín",
-          "gp": 34,
+          "gp": 35,
           "pen": 149
         },
         {
           "team": "HC Dynamo Pardubice B",
-          "gp": 35,
+          "gp": 36,
           "pen": 143
         },
         {
           "team": "HC Baník Sokolov",
-          "gp": 35,
+          "gp": 36,
           "pen": 142
         },
         {
           "team": "Piráti Chomutov",
-          "gp": 35,
+          "gp": 36,
           "pen": 140
         },
         {
           "team": "HC Stadion Litoměřice",
-          "gp": 33,
+          "gp": 34,
           "pen": 139
         },
         {
           "team": "RI OKNA Berani Zlín",
-          "gp": 35,
+          "gp": 36,
           "pen": 136
         },
         {
           "team": "HC ZUBR Přerov",
-          "gp": 35,
+          "gp": 36,
           "pen": 135
         },
         {
           "team": "AZ Havířov",
-          "gp": 35,
+          "gp": 36,
           "pen": 134
         },
         {
           "team": "Horácká Slavia Třebíč",
-          "gp": 35,
+          "gp": 36,
           "pen": 133
         },
         {
           "team": "HC Tábor",
-          "gp": 34,
+          "gp": 35,
           "pen": 132
         },
         {
           "team": "Podívejte se na našich 117 partnerů",
-          "gp": 35,
+          "gp": 36,
           "pen": 130
         },
         {
           "team": "HC Frýdek-Místek",
-          "gp": 35,
+          "gp": 36,
           "pen": 122
         }
       ]
