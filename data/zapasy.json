@@ -1,136 +1,6 @@
 {
-  "aktualizovano": "2026-12-29T12:26:07.892Z",
+  "aktualizovano": "2026-12-30T01:38:20.600Z",
   "dny": {
-    "2026-12-29": [
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "16:00",
-        "domaci": "Zlín",
-        "hoste": "Kolín",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "16:45",
-        "domaci": "Jihlava",
-        "hoste": "Vsetín",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:00",
-        "domaci": "Frýdek-Místek",
-        "hoste": "Přerov",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:30",
-        "domaci": "Chomutov",
-        "hoste": "Tábor",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "17:30",
-        "domaci": "Třebíč",
-        "hoste": "Havířov",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "18:00",
-        "domaci": "Pardubice B",
-        "hoste": "Litoměřice",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Cesko",
-        "liga": "Maxa liga",
-        "cas": "18:00",
-        "domaci": "Slavia Praha",
-        "hoste": "Sokolov",
-        "soutez": "maxaliga"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "16:30",
-        "domaci": "Ässät",
-        "hoste": "Jukurit",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "17:30",
-        "domaci": "Hämeenlinna",
-        "hoste": "TPS Turku",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "17:30",
-        "domaci": "Jokerit",
-        "hoste": "Kiekko-Espoo",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Finsko",
-        "liga": "Liiga",
-        "cas": "17:30",
-        "domaci": "Pelicans",
-        "hoste": "KalPa",
-        "soutez": "finsko"
-      },
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "19:30",
-        "domaci": "Eisbären Berlín",
-        "hoste": "Augsburg",
-        "soutez": "nemecko"
-      },
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "19:30",
-        "domaci": "Kolín n. R.",
-        "hoste": "Mnichov",
-        "soutez": "nemecko"
-      },
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "19:30",
-        "domaci": "Krefeld",
-        "hoste": "Bremerhaven",
-        "soutez": "nemecko"
-      },
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "19:30",
-        "domaci": "Schwenninger",
-        "hoste": "Frankfurt",
-        "soutez": "nemecko"
-      },
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "19:30",
-        "domaci": "Straubing",
-        "hoste": "Wolfsburg",
-        "soutez": "nemecko"
-      }
-    ],
     "2026-12-30": [
       {
         "zeme": "Cesko",
@@ -387,6 +257,16 @@
         "domaci": "Milano",
         "hoste": "Bolzano",
         "soutez": "rakousko"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "13:00",
+        "domaci": "Kolín n. R.",
+        "hoste": "Bremerhaven",
+        "soutez": "nemecko"
       }
     ]
   },

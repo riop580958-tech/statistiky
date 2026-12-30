@@ -91,87 +91,87 @@
       ]
     },
     "maxaliga": {
-      "aktualizovano": "2026-12-29T20:27:43.847Z",
+      "aktualizovano": "2026-12-30T01:35:23.835Z",
       "tymy": [
         {
           "team": "HC Dukla Jihlava",
           "gp": 36,
-          "pen": 170
+          "pen": 177
         },
         {
           "team": "VHK ROBE Vsetín",
           "gp": 36,
-          "pen": 168
+          "pen": 173
         },
         {
           "team": "SC Retia Kolín",
           "gp": 35,
-          "pen": 149
+          "pen": 156
         },
         {
           "team": "HC Dynamo Pardubice B",
           "gp": 36,
-          "pen": 143
-        },
-        {
-          "team": "HC Baník Sokolov",
-          "gp": 36,
-          "pen": 142
-        },
-        {
-          "team": "Piráti Chomutov",
-          "gp": 36,
-          "pen": 140
+          "pen": 149
         },
         {
           "team": "HC Stadion Litoměřice",
           "gp": 34,
-          "pen": 139
+          "pen": 147
+        },
+        {
+          "team": "HC Baník Sokolov",
+          "gp": 36,
+          "pen": 145
         },
         {
           "team": "RI OKNA Berani Zlín",
           "gp": 36,
-          "pen": 136
+          "pen": 143
+        },
+        {
+          "team": "Piráti Chomutov",
+          "gp": 36,
+          "pen": 142
         },
         {
           "team": "HC ZUBR Přerov",
           "gp": 36,
-          "pen": 135
+          "pen": 139
         },
         {
           "team": "AZ Havířov",
           "gp": 36,
-          "pen": 134
-        },
-        {
-          "team": "Horácká Slavia Třebíč",
-          "gp": 36,
-          "pen": 133
+          "pen": 138
         },
         {
           "team": "HC Tábor",
           "gp": 35,
-          "pen": 132
+          "pen": 137
         },
         {
-          "team": "Podívejte se na našich 117 partnerů",
+          "team": "Horácká Slavia Třebíč",
           "gp": 36,
-          "pen": 130
+          "pen": 137
+        },
+        {
+          "team": "HC Slavia Praha",
+          "gp": 36,
+          "pen": 133
         },
         {
           "team": "HC Frýdek-Místek",
           "gp": 36,
-          "pen": 122
+          "pen": 124
         }
       ]
     },
     "nemecko": {
-      "aktualizovano": "2026-12-27T21:28:21.430Z",
+      "aktualizovano": "2026-12-30T01:37:54.605Z",
       "tymy": [
         {
           "team": "Kölner Haie",
-          "gp": 31,
-          "pen": 92
+          "gp": 32,
+          "pen": 94
         },
         {
           "team": "Adler Mannheim",
@@ -179,29 +179,24 @@
           "pen": 106
         },
         {
-          "team": "Löwen Frankfurt",
-          "gp": 30,
-          "pen": 99
-        },
-        {
           "team": "ERC Ingolstadt",
           "gp": 31,
           "pen": 107
         },
         {
-          "team": "Schwenninger Wild Wings",
+          "team": "Löwen Frankfurt",
           "gp": 31,
           "pen": 104
         },
         {
-          "team": "EHC Red Bull München",
-          "gp": 30,
-          "pen": 115
+          "team": "Schwenninger Wild Wings",
+          "gp": 32,
+          "pen": 107
         },
         {
-          "team": "Eisbären Berlin",
-          "gp": 30,
-          "pen": 113
+          "team": "EHC Red Bull München",
+          "gp": 31,
+          "pen": 115
         },
         {
           "team": "Iserlohn Roosters",
@@ -209,34 +204,39 @@
           "pen": 107
         },
         {
-          "team": "Grizzlys Wolfsburg",
+          "team": "Eisbären Berlin",
           "gp": 31,
-          "pen": 114
+          "pen": 115
+        },
+        {
+          "team": "Grizzlys Wolfsburg",
+          "gp": 32,
+          "pen": 117
         },
         {
           "team": "Krefeld Pinguine",
-          "gp": 31,
-          "pen": 120
+          "gp": 32,
+          "pen": 125
         },
         {
           "team": "Augsburger Panther",
-          "gp": 30,
-          "pen": 121
+          "gp": 31,
+          "pen": 126
         },
         {
           "team": "Pinguins Bremerhaven",
-          "gp": 30,
-          "pen": 105
-        },
-        {
-          "team": "Straubing Tigers",
-          "gp": 30,
-          "pen": 122
+          "gp": 31,
+          "pen": 111
         },
         {
           "team": "Nürnberg Ice Tigers",
           "gp": 31,
           "pen": 127
+        },
+        {
+          "team": "Straubing Tigers",
+          "gp": 31,
+          "pen": 126
         }
       ]
     },
