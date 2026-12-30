@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-30T08:42:06.615Z",
+  "aktualizovano": "2026-12-30T17:00:41.868Z",
   "dny": {
     "2026-12-30": [
       {
@@ -109,14 +109,6 @@
       {
         "zeme": "Slovensko",
         "liga": "Tipsport liga",
-        "cas": "17:00",
-        "domaci": "Michalovce",
-        "hoste": "Lip. Mikuláš",
-        "soutez": "slovensko"
-      },
-      {
-        "zeme": "Slovensko",
-        "liga": "Tipsport liga",
         "cas": "17:30",
         "domaci": "Spišská N. Ves",
         "hoste": "Poprad",
@@ -128,14 +120,6 @@
         "cas": "18:00",
         "domaci": "Prešov",
         "hoste": "Košice",
-        "soutez": "slovensko"
-      },
-      {
-        "zeme": "Slovensko",
-        "liga": "Tipsport liga",
-        "cas": "18:00",
-        "domaci": "Trenčín",
-        "hoste": "Žilina",
         "soutez": "slovensko"
       },
       {
