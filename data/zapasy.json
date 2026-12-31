@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-31T03:43:13.552Z",
+  "aktualizovano": "2026-12-31T12:14:40.909Z",
   "dny": {
     "2026-12-31": [
       {
@@ -63,38 +63,6 @@
     ]
   },
   "nhl_us": {
-    "2026-12-30": [
-      {
-        "domaci": "New York Islanders",
-        "hoste": "Washington Capitals",
-        "cas_cz": "22:00",
-        "cas_et": "16:00"
-      },
-      {
-        "domaci": "Florida Panthers",
-        "hoste": "Buffalo Sabres",
-        "cas_cz": "01:00",
-        "cas_et": "19:00"
-      },
-      {
-        "domaci": "Boston Bruins",
-        "hoste": "Edmonton Oilers",
-        "cas_cz": "01:30",
-        "cas_et": "19:30"
-      },
-      {
-        "domaci": "Vancouver Canucks",
-        "hoste": "Seattle Kraken",
-        "cas_cz": "03:30",
-        "cas_et": "21:30"
-      },
-      {
-        "domaci": "Los Angeles Kings",
-        "hoste": "Toronto Maple Leafs",
-        "cas_cz": "04:00",
-        "cas_et": "22:00"
-      }
-    ],
     "2026-12-31": [
       {
         "domaci": "Ottawa Senators",
@@ -143,6 +111,38 @@
         "hoste": "New York Rangers",
         "cas_cz": "03:00",
         "cas_et": "21:00"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "domaci": "Nashville Predators",
+        "hoste": "Florida Panthers",
+        "cas_cz": "20:00",
+        "cas_et": "14:00"
+      },
+      {
+        "domaci": "Chicago Blackhawks",
+        "hoste": "Boston Bruins",
+        "cas_cz": "21:00",
+        "cas_et": "15:00"
+      },
+      {
+        "domaci": "Anaheim Ducks",
+        "hoste": "New Jersey Devils",
+        "cas_cz": "22:00",
+        "cas_et": "16:00"
+      },
+      {
+        "domaci": "San Jose Sharks",
+        "hoste": "Philadelphia Flyers",
+        "cas_cz": "22:00",
+        "cas_et": "16:00"
+      },
+      {
+        "domaci": "Pittsburgh Penguins",
+        "hoste": "Minnesota Wild",
+        "cas_cz": "00:00",
+        "cas_et": "18:00"
       }
     ]
   }
