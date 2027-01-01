@@ -1,16 +1,6 @@
 {
-  "aktualizovano": "2026-12-31T12:14:40.909Z",
+  "aktualizovano": "2027-01-01T01:41:28.908Z",
   "dny": {
-    "2026-12-31": [
-      {
-        "zeme": "Nemecko",
-        "liga": "DEL",
-        "cas": "13:00",
-        "domaci": "Kolín n. R.",
-        "hoste": "Bremerhaven",
-        "soutez": "nemecko"
-      }
-    ],
     "2027-01-01": [
       {
         "zeme": "Rakousko",
@@ -59,6 +49,216 @@
         "domaci": "Klagenfurt",
         "hoste": "HK Olimpija",
         "soutez": "rakousko"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "15:00",
+        "domaci": "IFK Helsinki",
+        "hoste": "Tappara",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Ässät",
+        "hoste": "Sport",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Ilves",
+        "hoste": "TPS Turku",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Jokerit",
+        "hoste": "KalPa",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Kärpät",
+        "hoste": "Hämeenlinna",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Kiekko-Espoo",
+        "hoste": "JYP",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Lukko",
+        "hoste": "KooKoo",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Finsko",
+        "liga": "Liiga",
+        "cas": "16:00",
+        "domaci": "Pelicans",
+        "hoste": "Jukurit",
+        "soutez": "finsko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "18:00",
+        "domaci": "Iserlohn",
+        "hoste": "Kolín n. R.",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "20:00",
+        "domaci": "Augsburg",
+        "hoste": "Schwenninger",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "20:00",
+        "domaci": "Eisbären Berlín",
+        "hoste": "Krefeld",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Djurgården",
+        "hoste": "Malmö",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Färjestad",
+        "hoste": "Timra",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "15:15",
+        "domaci": "Luleå",
+        "hoste": "IF Bjorkloven",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Linköping",
+        "hoste": "Frölunda",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Rögle",
+        "hoste": "Brynäs",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Skellefteå",
+        "hoste": "Örebro",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Svedsko",
+        "liga": "SHL",
+        "cas": "18:00",
+        "domaci": "Växjö",
+        "hoste": "HV 71",
+        "soutez": "svedsko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Milano",
+        "hoste": "Vorarlberg",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Servette",
+        "hoste": "Bern",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Ajoie",
+        "hoste": "Davos",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Ambri-Piotta",
+        "hoste": "Lausanne",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Biel",
+        "hoste": "Langnau",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Curych",
+        "hoste": "Zug",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Kloten",
+        "hoste": "Fribourg",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Rapperswil-Jona",
+        "hoste": "Lugano",
+        "soutez": "svycarsko"
       }
     ]
   },
