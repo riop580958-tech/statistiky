@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2027-01-01T01:41:12.511Z",
+      "aktualizovano": "2027-01-01T09:42:57.422Z",
       "tymy": [
         {
           "team": "Florida Panthers",
@@ -274,19 +274,24 @@
           "pen": 145
         },
         {
+          "team": "Utah Mammoth",
+          "gp": 42,
+          "pen": 144
+        },
+        {
+          "team": "Calgary Flames",
+          "gp": 41,
+          "pen": 143
+        },
+        {
           "team": "Anaheim Ducks",
           "gp": 41,
           "pen": 143
         },
         {
-          "team": "Utah Mammoth",
+          "team": "New York Rangers",
           "gp": 41,
-          "pen": 143
-        },
-        {
-          "team": "Calgary Flames",
-          "gp": 40,
-          "pen": 141
+          "pen": 140
         },
         {
           "team": "Buffalo Sabres",
@@ -294,12 +299,12 @@
           "pen": 137
         },
         {
-          "team": "Toronto Maple Leafs",
+          "team": "Cookie Policy",
           "gp": 42,
           "pen": 137
         },
         {
-          "team": "Tampa Bay Lightning",
+          "team": "Terms of Service",
           "gp": 41,
           "pen": 137
         },
@@ -309,9 +314,9 @@
           "pen": 137
         },
         {
-          "team": "New York Rangers",
-          "gp": 40,
-          "pen": 136
+          "team": "Dallas Stars",
+          "gp": 39,
+          "pen": 132
         },
         {
           "team": "Philadelphia Flyers",
@@ -334,11 +339,6 @@
           "pen": 128
         },
         {
-          "team": "Dallas Stars",
-          "gp": 38,
-          "pen": 128
-        },
-        {
           "team": "Carolina Hurricanes",
           "gp": 40,
           "pen": 122
@@ -349,14 +349,14 @@
           "pen": 121
         },
         {
-          "team": "Vegas Golden Knights",
+          "team": "Winnipeg Jets",
           "gp": 42,
           "pen": 121
         },
         {
-          "team": "Winnipeg Jets",
-          "gp": 41,
-          "pen": 120
+          "team": "Vegas Golden Knights",
+          "gp": 42,
+          "pen": 121
         },
         {
           "team": "New York Islanders",
@@ -385,8 +385,8 @@
         },
         {
           "team": "Colorado Avalanche",
-          "gp": 38,
-          "pen": 113
+          "gp": 39,
+          "pen": 114
         },
         {
           "team": "New Jersey Devils",
