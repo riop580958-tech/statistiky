@@ -241,12 +241,17 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2027-01-01T18:11:15.273Z",
+      "aktualizovano": "2027-01-02T00:09:12.646Z",
       "tymy": [
         {
           "team": "Florida Panthers",
-          "gp": 40,
-          "pen": 168
+          "gp": 41,
+          "pen": 172
+        },
+        {
+          "team": "San Jose Sharks",
+          "gp": 44,
+          "pen": 161
         },
         {
           "team": "Montréal Canadiens",
@@ -254,14 +259,9 @@
           "pen": 160
         },
         {
-          "team": "San Jose Sharks",
-          "gp": 43,
-          "pen": 159
-        },
-        {
           "team": "Boston Bruins",
-          "gp": 40,
-          "pen": 156
+          "gp": 41,
+          "pen": 157
         },
         {
           "team": "Ottawa Senators",
@@ -314,24 +314,24 @@
           "pen": 137
         },
         {
+          "team": "Philadelphia Flyers",
+          "gp": 42,
+          "pen": 133
+        },
+        {
+          "team": "Chicago Blackhawks",
+          "gp": 39,
+          "pen": 132
+        },
+        {
           "team": "Dallas Stars",
           "gp": 39,
           "pen": 132
         },
         {
-          "team": "Philadelphia Flyers",
-          "gp": 41,
-          "pen": 131
-        },
-        {
           "team": "Los Angeles Kings",
           "gp": 38,
           "pen": 130
-        },
-        {
-          "team": "Chicago Blackhawks",
-          "gp": 38,
-          "pen": 129
         },
         {
           "team": "Detroit Red Wings",
@@ -389,14 +389,14 @@
           "pen": 114
         },
         {
+          "team": "Nashville Predators",
+          "gp": 41,
+          "pen": 109
+        },
+        {
           "team": "New Jersey Devils",
           "gp": 41,
           "pen": 105
-        },
-        {
-          "team": "Nashville Predators",
-          "gp": 40,
-          "pen": 104
         },
         {
           "team": "Columbus Blue Jackets",
@@ -406,27 +406,22 @@
       ]
     },
     "rakousko": {
-      "aktualizovano": "2026-12-30T22:48:26.770Z",
+      "aktualizovano": "2027-01-02T00:09:04.898Z",
       "tymy": [
         {
-          "team": "Vienna Capitals",
-          "gp": 34,
-          "pen": 132
+          "team": "FTC-Telekom",
+          "gp": 35,
+          "pen": 120
         },
         {
-          "team": "FTC-Telekom",
-          "gp": 34,
-          "pen": 116
+          "team": "Vienna Capitals",
+          "gp": 35,
+          "pen": 133
         },
         {
           "team": "HCB Südtirol Alperia",
-          "gp": 35,
-          "pen": 131
-        },
-        {
-          "team": "EC Red Bull Salzburg",
-          "gp": 35,
-          "pen": 143
+          "gp": 36,
+          "pen": 136
         },
         {
           "team": "Milano HC",
@@ -434,24 +429,29 @@
           "pen": 129
         },
         {
-          "team": "EC iDM Wärmepumpen VSV",
-          "gp": 34,
-          "pen": 132
+          "team": "EC Red Bull Salzburg",
+          "gp": 36,
+          "pen": 148
         },
         {
           "team": "HC Falkensteiner Pustertal",
-          "gp": 35,
-          "pen": 136
+          "gp": 36,
+          "pen": 140
         },
         {
-          "team": "Olimpija Ljubljana",
-          "gp": 37,
-          "pen": 135
+          "team": "EC iDM Wärmepumpen VSV",
+          "gp": 35,
+          "pen": 133
         },
         {
           "team": "Moser Medical Graz99ers",
-          "gp": 35,
-          "pen": 141
+          "gp": 36,
+          "pen": 143
+        },
+        {
+          "team": "Olimpija Ljubljana",
+          "gp": 38,
+          "pen": 139
         },
         {
           "team": "Pioneers Vorarlberg",
@@ -459,24 +459,24 @@
           "pen": 96
         },
         {
-          "team": "EC-KAC",
-          "gp": 35,
-          "pen": 140
+          "team": "Steinbach Black Wings Linz",
+          "gp": 36,
+          "pen": 147
         },
         {
-          "team": "Steinbach Black Wings Linz",
-          "gp": 35,
+          "team": "EC-KAC",
+          "gp": 36,
           "pen": 144
         },
         {
           "team": "HC TIWAG Innsbruck - Die Haie",
-          "gp": 35,
-          "pen": 129
+          "gp": 36,
+          "pen": 131
         },
         {
           "team": "Hydro Fehervar AV 19",
-          "gp": 35,
-          "pen": 138
+          "gp": 36,
+          "pen": 141
         }
       ]
     },

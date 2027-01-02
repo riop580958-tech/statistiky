@@ -1,56 +1,6 @@
 {
-  "aktualizovano": "2027-01-01T09:43:16.649Z",
+  "aktualizovano": "2027-01-02T00:09:30.174Z",
   "dny": {
-    "2027-01-01": [
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "17:30",
-        "domaci": "Graz",
-        "hoste": "Salzburg",
-        "soutez": "rakousko"
-      },
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "17:30",
-        "domaci": "Innsbruck",
-        "hoste": "Linec",
-        "soutez": "rakousko"
-      },
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "17:30",
-        "domaci": "Vídeň",
-        "hoste": "Fehervar AV19",
-        "soutez": "rakousko"
-      },
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "18:00",
-        "domaci": "Valpusteria",
-        "hoste": "Bolzano",
-        "soutez": "rakousko"
-      },
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "18:00",
-        "domaci": "Villach",
-        "hoste": "Ferencváros",
-        "soutez": "rakousko"
-      },
-      {
-        "zeme": "Rakousko",
-        "liga": "ICE Hockey League",
-        "cas": "19:15",
-        "domaci": "Klagenfurt",
-        "hoste": "HK Olimpija",
-        "soutez": "rakousko"
-      }
-    ],
     "2027-01-02": [
       {
         "zeme": "Finsko",
@@ -258,6 +208,304 @@
         "cas": "",
         "domaci": "Rapperswil-Jona",
         "hoste": "Lugano",
+        "soutez": "svycarsko"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "12:00",
+        "domaci": "Třinec",
+        "hoste": "Litvínov",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Kladno",
+        "hoste": "Mountfield HK",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Kometa Brno",
+        "hoste": "Mladá Boleslav",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Liberec",
+        "hoste": "Olomouc",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Sparta Praha",
+        "hoste": "České Budějovice",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:00",
+        "domaci": "Vítkovice",
+        "hoste": "Karlovy Vary",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Tipsport Extraliga",
+        "cas": "16:30",
+        "domaci": "Plzeň",
+        "hoste": "Pardubice",
+        "soutez": "cesko"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "16:00",
+        "domaci": "Vsetín",
+        "hoste": "Chomutov",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Havířov",
+        "hoste": "Pardubice B",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Litoměřice",
+        "hoste": "Zlín",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Přerov",
+        "hoste": "Slavia Praha",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Sokolov",
+        "hoste": "Třebíč",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:00",
+        "domaci": "Tábor",
+        "hoste": "Frýdek-Místek",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Cesko",
+        "liga": "Maxa liga",
+        "cas": "17:30",
+        "domaci": "Jihlava",
+        "hoste": "Kolín",
+        "soutez": "maxaliga"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "14:00",
+        "domaci": "Mnichov",
+        "hoste": "Straubing",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "16:30",
+        "domaci": "Frankfurt",
+        "hoste": "Ingolstadt",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "16:30",
+        "domaci": "Mannheim",
+        "hoste": "Bremerhaven",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Nemecko",
+        "liga": "DEL",
+        "cas": "19:00",
+        "domaci": "Wolfsburg",
+        "hoste": "Norimberk",
+        "soutez": "nemecko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "15:00",
+        "domaci": "Žilina",
+        "hoste": "Nitra",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "15:30",
+        "domaci": "B. Bystrica",
+        "hoste": "Trenčín",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:00",
+        "domaci": "Poprad",
+        "hoste": "Košice",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "16:30",
+        "domaci": "Michalovce",
+        "hoste": "Prešov",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "17:00",
+        "domaci": "Lip. Mikuláš",
+        "hoste": "Spišská N. Ves",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Slovensko",
+        "liga": "Tipsport liga",
+        "cas": "18:00",
+        "domaci": "Zvolen",
+        "hoste": "Slovan Bratislava",
+        "soutez": "slovensko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "HK Olimpija",
+        "hoste": "Villach",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Ferencváros",
+        "hoste": "Vídeň",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Bolzano",
+        "hoste": "Vorarlberg",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Fehervar AV19",
+        "hoste": "Graz",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Innsbruck",
+        "hoste": "Klagenfurt",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Linec",
+        "hoste": "Salzburg",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Rakousko",
+        "liga": "ICE Hockey League",
+        "cas": "",
+        "domaci": "Valpusteria",
+        "hoste": "Milano",
+        "soutez": "rakousko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Bern",
+        "hoste": "Kloten",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Davos",
+        "hoste": "Biel",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Fribourg",
+        "hoste": "Rapperswil-Jona",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Langnau",
+        "hoste": "Ambri-Piotta",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Lugano",
+        "hoste": "Ajoie",
+        "soutez": "svycarsko"
+      },
+      {
+        "zeme": "Svycarsko",
+        "liga": "National League",
+        "cas": "",
+        "domaci": "Zug",
+        "hoste": "Servette",
         "soutez": "svycarsko"
       }
     ]
