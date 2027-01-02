@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2027-01-02T00:09:30.174Z",
+  "aktualizovano": "2027-01-02T06:05:35.924Z",
   "dny": {
     "2027-01-02": [
       {
@@ -511,38 +511,6 @@
     ]
   },
   "nhl_us": {
-    "2027-01-01": [
-      {
-        "domaci": "Nashville Predators",
-        "hoste": "Florida Panthers",
-        "cas_cz": "20:00",
-        "cas_et": "14:00"
-      },
-      {
-        "domaci": "Chicago Blackhawks",
-        "hoste": "Boston Bruins",
-        "cas_cz": "21:00",
-        "cas_et": "15:00"
-      },
-      {
-        "domaci": "Anaheim Ducks",
-        "hoste": "New Jersey Devils",
-        "cas_cz": "22:00",
-        "cas_et": "16:00"
-      },
-      {
-        "domaci": "San Jose Sharks",
-        "hoste": "Philadelphia Flyers",
-        "cas_cz": "22:00",
-        "cas_et": "16:00"
-      },
-      {
-        "domaci": "Pittsburgh Penguins",
-        "hoste": "Minnesota Wild",
-        "cas_cz": "00:00",
-        "cas_et": "18:00"
-      }
-    ],
     "2027-01-02": [
       {
         "domaci": "Florida Panthers",
@@ -627,6 +595,38 @@
         "hoste": "New York Islanders",
         "cas_cz": "04:00",
         "cas_et": "22:00"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "domaci": "Pittsburgh Penguins",
+        "hoste": "Edmonton Oilers",
+        "cas_cz": "21:00",
+        "cas_et": "15:00"
+      },
+      {
+        "domaci": "New York Rangers",
+        "hoste": "Columbus Blue Jackets",
+        "cas_cz": "00:00",
+        "cas_et": "18:00"
+      },
+      {
+        "domaci": "St. Louis Blues",
+        "hoste": "Calgary Flames",
+        "cas_cz": "01:00",
+        "cas_et": "19:00"
+      },
+      {
+        "domaci": "Anaheim Ducks",
+        "hoste": "Philadelphia Flyers",
+        "cas_cz": "02:00",
+        "cas_et": "20:00"
+      },
+      {
+        "domaci": "Seattle Kraken",
+        "hoste": "Vancouver Canucks",
+        "cas_cz": "02:00",
+        "cas_et": "20:00"
       }
     ]
   }

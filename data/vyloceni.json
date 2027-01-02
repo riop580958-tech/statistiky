@@ -241,7 +241,7 @@
       ]
     },
     "nhl": {
-      "aktualizovano": "2027-01-02T00:09:12.646Z",
+      "aktualizovano": "2027-01-02T06:05:16.800Z",
       "tymy": [
         {
           "team": "Florida Panthers",
@@ -274,17 +274,17 @@
           "pen": 145
         },
         {
+          "team": "Anaheim Ducks",
+          "gp": 42,
+          "pen": 144
+        },
+        {
           "team": "Utah Mammoth",
           "gp": 42,
           "pen": 144
         },
         {
           "team": "Calgary Flames",
-          "gp": 41,
-          "pen": 143
-        },
-        {
-          "team": "Anaheim Ducks",
           "gp": 41,
           "pen": 143
         },
@@ -359,13 +359,13 @@
           "pen": 121
         },
         {
-          "team": "New York Islanders",
-          "gp": 40,
-          "pen": 119
+          "team": "Minnesota Wild",
+          "gp": 42,
+          "pen": 120
         },
         {
-          "team": "Minnesota Wild",
-          "gp": 41,
+          "team": "New York Islanders",
+          "gp": 40,
           "pen": 119
         },
         {
@@ -375,7 +375,7 @@
         },
         {
           "team": "Pittsburgh Penguins",
-          "gp": 40,
+          "gp": 41,
           "pen": 116
         },
         {
@@ -395,7 +395,7 @@
         },
         {
           "team": "New Jersey Devils",
-          "gp": 41,
+          "gp": 42,
           "pen": 105
         },
         {
