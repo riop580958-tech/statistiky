@@ -556,7 +556,7 @@
       ]
     },
     "svycarsko": {
-      "aktualizovano": "2026-12-23T21:22:33.190Z",
+      "aktualizovano": "2027-01-02T13:34:22.024Z",
       "tymy": [
         {
           "team": "Lausanne HC",
@@ -580,8 +580,8 @@
         },
         {
           "team": "Genève-Servette HC",
-          "gp": 32,
-          "pen": 106
+          "gp": 33,
+          "pen": 107
         },
         {
           "team": "Fribourg-Gottéron",
@@ -605,7 +605,7 @@
         },
         {
           "team": "SC Bern",
-          "gp": 32,
+          "gp": 33,
           "pen": 113
         },
         {
